@@ -1597,6 +1597,10 @@ class MobileWatchViewModel(app: Application) : AndroidViewModel(app) {
     fun defaultZoneView(): String = prefs.getString("defZoneView", "all") ?: "all"
     fun setDefaultMobView(v: String) { prefs.edit().putString("defMobView", v).apply(); ui = ui.copy(mobView = v) }
     fun setDefaultZoneView(v: String) { prefs.edit().putString("defZoneView", v).apply(); ui = ui.copy(zoneView = v) }
+    /** How wide the Character tab's gear grid may get: full, large, medium or small. */
+    var gearGridSize by mutableStateOf(prefs.getString("gearGridSize", "full") ?: "full")
+        private set
+    fun chooseGearGridSize(v: String) { prefs.edit().putString("gearGridSize", v).apply(); gearGridSize = v }
     fun setMobFilter(v: String) { ui = ui.copy(mobFilter = v) }
     fun setZoneFilter(v: String) { ui = ui.copy(zoneFilter = v) }
     fun clearMob() { ui = ui.copy(selectedMob = null, selectedSubtype = null, mobLevelCtx = "") }

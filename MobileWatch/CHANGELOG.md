@@ -6,13 +6,37 @@
   shows the track, its details and artwork, its controls work, and you can browse
   your favourites, playlists, expansions or all tracks, or ask for a track by
   voice. Other car stereos and watches now show the track's details too.
+- **Orvail Box NMs.** The 24 new Adoulin notorious monsters are in the Bestiary and
+  on their zones' pages, with positions, placeholders, gear and Celestite. View by
+  Content lists them together.
+- **Gear grid size.** Settings > Defaults > Gear grid makes the Character tab's gear
+  grid smaller, for tablets: Full width, Large, Medium or Small.
 
 ### Changed
 
+- **Keep zone maps on your phone.** Settings > Maps takes a folder holding the map
+  files; with one chosen, maps open straight from it with no download. Left blank,
+  maps download the first time you open a zone, as before.
+- **Trust Ascension in the Trusts tab.** The old "Alter Ego Equipment System"
+  section is now **Trust Ascension**: how to unlock, register and equip Celestite,
+  and what each equipment slot reaches.
+- **Celestite list in the Trusts tab.** Every type, what it does at each slot level,
+  and where to get it.
+- **The menu sets Settings, About and Support apart** from the tabs, with a
+  dividing line above them and their names in blue.
 - **Zone pages show just the track title** for the zone's music.
 - **Opening a group keeps its heading in view.** In the Bestiary and Zones lists,
   the opened group's heading moves to the top and stays there, while everything
   inside it scrolls in its own box underneath.
+
+### Fixed
+
+- **Tell alerts arrive.** Someone sending you a tell now gives a notification with
+  their name and message, and turns the Tell tab red. Update OmniWatch as well.
+- **Where Is NM shows Limbus reports again.** The tracker moved to
+  vana-portal.com, and the Events tab now reads it from there.
+- **Domain Invasion comes from Vana Portal too**, and shows when Mireu was last
+  killed on your world, with how long ago, along with the area coming up next.
 
 ---
 

@@ -16,7 +16,7 @@ cached on the device (see **Zone maps** below).
 | **Items** | 23,503 items. Search by name, live AH price history by world (Singles/Stacks, low/median/high), on-sale counts, world population, and a cross-server median ranking. |
 | **Events** | Current in-game campaigns and seasonal events. |
 | **Jobs** | All 22 jobs — traits, abilities, spells, Corsair rolls, and pet rosters: 98 Beastmaster jug familiars and 22 Summoner avatars. |
-| **Bestiary** | **6,810 monsters** across 218 families, browsable by family, by zone or by content. Resist grid, immunities, absorbs, detection, drops, spawn conditions, per-zone level ranges, and **1,591 ability definitions** with target shape, element and effects. |
+| **Bestiary** | **6,834 monsters** across 218 families, browsable by family, by zone or by content. Resist grid, immunities, absorbs, detection, drops, spawn conditions, per-zone level ranges, and **1,591 ability definitions** with target shape, element and effects. |
 | **Zones** | 294 zones. Maps, travel and transport schedules, battlefields, quests, NM and mob rosters, connected-zone navigation. |
 | **Content** | Endgame content organised by strategy — Dynamis and Dynamis Divergence, area by area, with boss tiers, time extensions, farming routes and rewards read live from the bestiary. |
 | **Quests** | Every quest in the game's own quest log, 1,091 of them across the eleven sections the log itself uses — San d'Oria through Coalition. Tick one off as you finish it and the count on its area follows; tap the name for its BG-wiki page. |

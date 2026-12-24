@@ -1,6 +1,9 @@
 package com.balladofworms.mobilewatch
 
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.provider.DocumentsContract
 import android.graphics.BitmapFactory
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
@@ -20,6 +23,8 @@ object MapConfig {
     //      Simplest for testing; they ship inside the APK (watch total size for a full pack).
     //   2) Hosted: put the files at BASE_URL (a GitHub repo's raw URL works). No rebuild needed,
     //      keeps the APK small; downloaded maps are cached on device after first view.
+    //   3) On the phone: the user picks a folder in Settings > Maps (see MapFolder). When one is
+    //      set, maps come only from it (plus anything bundled) and the network is never used.
     const val BASE_URL = "https://raw.githubusercontent.com/BalladOfWorms/MobileWatch/main/maps/"
 
     // gif first (many packs are gif), same order OmniWatch probes.
@@ -27,6 +32,92 @@ object MapConfig {
 
     // Hex name styles, in probe order: zero-padded lower/upper, then bare lower/upper.
     val FORMATS = listOf("%02x_%d", "%02X_%d", "%x_%d", "%X_%d")
+}
+
+/**
+ * Settings > Maps: an optional folder on the phone holding the map pack (the same files as the
+ * repo's maps/ folder, e.g. 0a_0.gif). With a folder chosen, maps load from it and the network
+ * is never touched; with none, MapLoader downloads them the first time a zone is opened, as before.
+ *
+ * Read through the Storage Access Framework, like Gear luas: the folder's file names are listed
+ * once into memory (name -> document id), so finding a zone's pages costs no disk walking.
+ * If the chosen folder holds no maps itself but has a "maps" folder inside, that is used instead.
+ */
+object MapFolder {
+    private const val P_TREE = "maps_tree"
+    private fun prefs(c: Context) = c.getSharedPreferences("mobilewatch", Context.MODE_PRIVATE)
+
+    private var indexFor: String? = null
+    private var index: Map<String, String>? = null    // lowercase file name -> document id
+    private var parent: String? = null                // the tree uri the ids belong to
+
+    fun folder(c: Context): Uri? = prefs(c).getString(P_TREE, null)?.let { Uri.parse(it) }
+
+    /** A human name for the folder ("FFXI/maps"), or null when none is set. */
+    fun label(c: Context): String? = folder(c)?.let { uri ->
+        runCatching { DocumentsContract.getTreeDocumentId(uri).substringAfter(':').ifBlank { "/" } }.getOrNull()
+    }
+
+    fun set(c: Context, uri: Uri?) {
+        if (uri == null) prefs(c).edit().remove(P_TREE).apply()
+        else {
+            runCatching { c.contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION) }
+            prefs(c).edit().putString(P_TREE, uri.toString()).apply()
+        }
+        synchronized(this) { indexFor = null; index = null }
+        MapLoader.clearMemory()
+    }
+
+    /** How many map files the folder holds, or null when it can't be read (moved, permission gone). */
+    fun count(c: Context): Int? = index(c)?.size
+
+    /** The folder's map files, built once per folder; null when no folder is set or it can't be read. */
+    @Synchronized
+    private fun index(c: Context): Map<String, String>? {
+        val tree = folder(c) ?: return null
+        if (indexFor == tree.toString() && index != null) return index
+        val top = list(c, tree, DocumentsContract.getTreeDocumentId(tree)) ?: return null
+        var files = top.filter { !it.third && isMap(it.second) }
+        if (files.isEmpty()) {
+            val sub = top.firstOrNull { it.third && it.second.equals("maps", ignoreCase = true) }
+            if (sub != null) files = (list(c, tree, sub.first) ?: emptyList()).filter { !it.third && isMap(it.second) }
+        }
+        index = files.associate { it.second.lowercase() to it.first }
+        indexFor = tree.toString(); parent = tree.toString()
+        return index
+    }
+
+    private fun isMap(name: String) = MapConfig.EXTENSIONS.any { name.endsWith(".$it", ignoreCase = true) }
+
+    /** (document id, display name, is a folder) for each child, or null when unreadable. */
+    private fun list(c: Context, tree: Uri, docId: String): List<Triple<String, String, Boolean>>? = runCatching {
+        val children = DocumentsContract.buildChildDocumentsUriUsingTree(tree, docId)
+        val out = ArrayList<Triple<String, String, Boolean>>()
+        c.contentResolver.query(children, arrayOf(
+            DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+            DocumentsContract.Document.COLUMN_DISPLAY_NAME,
+            DocumentsContract.Document.COLUMN_MIME_TYPE), null, null, null)?.use { cur ->
+            while (cur.moveToNext()) {
+                val id = cur.getString(0) ?: continue
+                val name = cur.getString(1) ?: continue
+                out.add(Triple(id, name, cur.getString(2) == DocumentsContract.Document.MIME_TYPE_DIR))
+            }
+        }
+        out.toList()
+    }.getOrNull()
+
+    /** True when a folder is chosen, whether or not it can currently be read. */
+    fun isSet(c: Context) = folder(c) != null
+
+    /** The bytes of [file] from the folder, or null when it isn't there. */
+    fun read(c: Context, file: String): ByteArray? {
+        val idx = index(c) ?: return null
+        val id = idx[file.lowercase()] ?: return null
+        val tree = Uri.parse(parent ?: return null)
+        return runCatching {
+            c.contentResolver.openInputStream(DocumentsContract.buildDocumentUriUsingTree(tree, id))?.use { it.readBytes() }
+        }.getOrNull()
+    }
 }
 
 /**
@@ -76,9 +167,33 @@ object MapLoader {
     private fun cacheDir(c: Context) = File(c.cacheDir, "maps").apply { mkdirs() }
     private fun manifest(c: Context, zoneId: Int) = File(cacheDir(c), ".idx_$zoneId")
 
+    /** Forget decoded maps, e.g. after the Settings > Maps folder changes. */
+    fun clearMemory() = synchronized(memCache) { memCache.clear() }
+
     /** All maps for a zone by its ID. */
     fun loadAll(context: Context, zoneId: Int): List<ImageBitmap> {
         synchronized(memCache) { memCache[zoneId]?.let { return it } }
+
+        // A map folder chosen in Settings: read from it alone. No manifest and no network --
+        // the folder is indexed in memory, so probing it costs nothing.
+        if (MapFolder.isSet(context)) {
+            val images = ArrayList<ImageBitmap>()
+            val seen = HashSet<Long>()
+            var style: Pair<String, String>? = null
+            for (i in 0..MAX_INDEX) {
+                val hit = combos(style).firstNotNullOfOrNull { (fmt, ext) ->
+                    val file = fmt.format(zoneId, i) + "." + ext
+                    readBundled(context, file)?.let { Hit(it, file, fmt to ext) }
+                        ?: MapFolder.read(context, file)?.let { b ->
+                            BitmapFactory.decodeByteArray(b, 0, b.size)?.let { Hit(it.asImageBitmap(), file, fmt to ext) }
+                        }
+                } ?: break
+                style = hit.style
+                if (seen.add(imageHash(hit.image))) images.add(hit.image)
+            }
+            if (images.isNotEmpty()) synchronized(memCache) { memCache[zoneId] = images }
+            return images
+        }
 
         readManifest(context, zoneId)?.let { cached ->
             if (cached.isNotEmpty()) synchronized(memCache) { memCache[zoneId] = cached }
@@ -178,11 +293,15 @@ object MapLoader {
         return null
     }
 
+    /** assets/maps/<file> only. */
+    private fun readBundled(context: Context, file: String): ImageBitmap? {
+        val b = runCatching { context.assets.open("maps/$file").use { it.readBytes() } }.getOrNull() ?: return null
+        return BitmapFactory.decodeByteArray(b, 0, b.size)?.asImageBitmap()
+    }
+
     /** assets/maps/<file>, then the disk cache. Never network. */
     private fun readLocal(context: Context, file: String): ImageBitmap? {
-        runCatching { context.assets.open("maps/$file").use { it.readBytes() } }.getOrNull()?.let { b ->
-            BitmapFactory.decodeByteArray(b, 0, b.size)?.let { return it.asImageBitmap() }
-        }
+        readBundled(context, file)?.let { return it }
         val f = File(cacheDir(context), file)
         if (f.exists() && f.length() > 0L) {
             BitmapFactory.decodeFile(f.path)?.let { return it.asImageBitmap() }

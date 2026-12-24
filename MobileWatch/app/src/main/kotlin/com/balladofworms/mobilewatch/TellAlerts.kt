@@ -61,8 +61,8 @@ object TellAlerts {
     internal fun prefs(ctx: Context) =
         ctx.getSharedPreferences("mobilewatch", Context.MODE_PRIVATE)
 
-    /** The message part of an incoming tell ("Friendguy>> you up?" -> "you up?"). */
-    fun body(text: String): String = text.replaceFirst(Regex("^[A-Za-z]{3,15}>>\\s?"), "")
+    /** The message part of an incoming tell (">>Friendguy : you up?" -> "you up?"). */
+    fun body(text: String): String = text.replaceFirst(Regex("^>>[A-Za-z]{3,15}\\s?:\\s?"), "")
 }
 
 class TellAlertService : Service() {

@@ -880,14 +880,17 @@ private fun SideMenu(vm: MobileWatchViewModel, close: () -> Unit) {
                     colors = itemColors,
                     modifier = Modifier.padding(horizontal = 8.dp).height(44.dp))
             }
-            HorizontalDivider(color = CharcoalDark, modifier = Modifier.padding(horizontal = 24.dp, vertical = 4.dp))
-            NavigationDrawerItem(label = { Text("Settings", fontSize = 14.sp) }, selected = false,
+            // A visible rule (CharcoalDark vanishes against the drawer) and blue labels set the
+            // app's own pages apart from the tabs above them.
+            HorizontalDivider(thickness = 1.dp, color = JobsBlue.copy(alpha = 0.35f),
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 10.dp))
+            NavigationDrawerItem(label = { Text("Settings", fontSize = 14.sp, color = JobsBlue) }, selected = false,
                 onClick = { close(); vm.openSettings() }, colors = itemColors,
                 modifier = Modifier.padding(horizontal = 8.dp).height(44.dp))
-            NavigationDrawerItem(label = { Text("About", fontSize = 14.sp) }, selected = false,
+            NavigationDrawerItem(label = { Text("About", fontSize = 14.sp, color = JobsBlue) }, selected = false,
                 onClick = { close(); vm.openAbout() }, colors = itemColors,
                 modifier = Modifier.padding(horizontal = 8.dp).height(44.dp))
-            NavigationDrawerItem(label = { Text("Support", fontSize = 14.sp) }, selected = false,
+            NavigationDrawerItem(label = { Text("Support", fontSize = 14.sp, color = JobsBlue) }, selected = false,
                 onClick = { close(); vm.openSupport() }, colors = itemColors,
                 modifier = Modifier.padding(horizontal = 8.dp).height(44.dp))
         }
@@ -6854,6 +6857,10 @@ private fun TrustScreen(vm: MobileWatchViewModel) {
     }
 }
 
+/** Mireu kill time in the phone's own time zone, e.g. "Dec 14, 12:51 PM". */
+private val DI_KILL_FMT: DateTimeFormatter =
+    DateTimeFormatter.ofPattern("MMM d, h:mm a").withZone(ZoneId.systemDefault())
+
 private fun agoText(epoch: Long): String {
     val secs = (System.currentTimeMillis() / 1000 - epoch).coerceAtLeast(0)
     return when {
@@ -6896,11 +6903,20 @@ private fun EventsContent(vm: MobileWatchViewModel) {
                 }
                 di != null -> {
                     Text("${ui.world}:  ${di.location}", color = AccentGold, fontWeight = FontWeight.Bold, fontSize = 16.sp)
-                    di.updatedEpoch?.let { Text("reported ${agoText(it)}", color = TextMuted, fontSize = 12.sp) }
+                    di.next?.let { Text("Next: $it", color = TextSoft, fontSize = 14.sp, fontWeight = FontWeight.Medium) }
+                    di.updatedEpoch?.let { Text("updated ${agoText(it)}", color = TextMuted, fontSize = 12.sp) }
+                    Spacer(Modifier.height(8.dp))
+                    Text("Mireu last killed", color = TextMuted, fontSize = 11.sp)
+                    Text(
+                        di.mireuKillEpoch?.let { "${DI_KILL_FMT.format(Instant.ofEpochSecond(it))}  \u00b7  ${agoText(it)}" }
+                            ?: "no kill recorded",
+                        color = TextSoft, fontSize = 14.sp, fontWeight = FontWeight.Medium
+                    )
                     TextButton(onClick = { vm.refreshDi() }) { Text("Refresh") }
                 }
                 else -> {
                     Text("No current report for ${ui.world}.", color = TextMuted, fontSize = 13.sp)
+                    DomainInvasion.lastError?.let { Text(it, color = AccentRed, fontSize = 11.sp) }
                     TextButton(onClick = { vm.refreshDi() }) { Text("Retry") }
                 }
             }
@@ -6928,6 +6944,7 @@ private fun EventsContent(vm: MobileWatchViewModel) {
                 }
                 else -> {
                     Text("No active NM/??? reports for ${ui.world}.", color = TextMuted, fontSize = 13.sp)
+                    WhereIsNm.lastError?.let { Text(it, color = AccentRed, fontSize = 11.sp) }
                     TextButton(onClick = { vm.refreshNm() }) { Text("Retry") }
                 }
             }
@@ -7040,7 +7057,20 @@ private fun SettingsScreen(vm: MobileWatchViewModel) {
                             defZone = it; vm.setDefaultZoneView(it)
                         }
                     }
+                    HorizontalDivider(color = CharcoalDark, modifier = Modifier.padding(vertical = 10.dp))
+                    Text("Size of the Character tab's gear grid on this device. Make it smaller on a tablet.",
+                        color = TextSoft, fontSize = 13.sp)
+                    Spacer(Modifier.height(10.dp))
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text("Gear grid", color = TextMuted, fontSize = 13.sp, maxLines = 1, softWrap = false, modifier = Modifier.widthIn(min = 60.dp))
+                        PickerButton("Size", vm.gearGridSize, GEAR_GRID_SIZES.map { it.first to it.second }) {
+                            vm.chooseGearGridSize(it)
+                        }
+                    }
                 }
+            }
+            FoldSection("Maps") {
+                MapFolderSettings()
             }
             FoldSection("Music") {
                 SectionCard(color = Panel) {
@@ -7525,14 +7555,23 @@ private fun SetPickRow(label: String, value: String, count: Int, enabled: Boolea
     }
 }
 
+// Settings > Defaults > Gear grid: key, label, and the widest the grid may get. A screen narrower
+// than that just fills, so these only change anything where there's room to spare.
+private val GEAR_GRID_SIZES = listOf(
+    Triple("full", "Full width", Dp.Infinity), Triple("large", "Large", 560.dp),
+    Triple("medium", "Medium", 440.dp), Triple("small", "Small", 330.dp),
+)
+
 @Composable
 private fun CharGearGrid(vm: MobileWatchViewModel, job: String) {
+    val maxWidth = GEAR_GRID_SIZES.firstOrNull { it.first == vm.gearGridSize }?.third ?: Dp.Infinity
     val c = vm.char
     val pieces = remember(c.setsVersion, c.snap, c.chosen, c.chosenWeapons, job, vm.charSub(job)) { vm.chosenPieces(job) }
     val haveBags = c.snap != null
     val pinItems = c.pinned[job]?.items
     val nowItems = remember(pieces, c.picks, pinItems) { if (pinItems == null) emptyMap() else vm.gridItemIds(job) }
-    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+    Column(Modifier.fillMaxWidth().wrapContentWidth(Alignment.CenterHorizontally).widthIn(max = maxWidth).fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(6.dp)) {
         GearSlots.GRID.chunked(4).forEach { row ->
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 row.forEach { slot ->
@@ -7797,6 +7836,46 @@ private fun OwnedGearRow(vm: MobileWatchViewModel, r: OwnedRow, now: GearStats.P
         }
     }
     HorizontalDivider(color = CharcoalDark)
+}
+
+/** Settings > Maps: an optional folder holding the zone map files. Blank = download as needed. */
+@Composable
+private fun MapFolderSettings() {
+    val ctx = LocalContext.current
+    var label by remember { mutableStateOf(MapFolder.label(ctx)) }
+    var count by remember { mutableStateOf<Int?>(null) }
+    var reload by remember { mutableStateOf(0) }
+    val pick = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
+        if (uri != null) { MapFolder.set(ctx, uri); label = MapFolder.label(ctx); reload++ }
+    }
+    LaunchedEffect(reload) { count = if (label == null) null else withContext(Dispatchers.IO) { MapFolder.count(ctx) } }
+    SectionCard(color = Panel) {
+        Text(when {
+                label == null -> "Downloaded as needed"
+                count == null -> "Map folder"
+                else -> "$count map file${if (count == 1) "" else "s"} on this phone"
+            }, color = TextPrimary, fontSize = 14.sp)
+        Spacer(Modifier.height(6.dp))
+        Text("Pick the folder holding your zone map files (named like 0a_0.gif) and maps load straight " +
+            "from the phone, with no download. Leave it blank and each zone's maps download the first " +
+            "time you open it.", color = TextSoft, fontSize = 13.sp)
+        Spacer(Modifier.height(10.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(label ?: "No folder chosen", color = if (label == null) TextMuted else TextPrimary,
+                fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+            if (label != null) TextButton(onClick = { MapFolder.set(ctx, null); label = null; reload++ }) {
+                Text("Clear", fontSize = 12.sp)
+            }
+            OutlinedButton(onClick = { pick.launch(null) }) { Text(if (label == null) "Choose folder" else "Change", fontSize = 12.sp) }
+        }
+        when {
+            label == null -> {}
+            count == null -> Text("Can't read that folder. Choose it again.", color = AccentRed, fontSize = 12.sp,
+                modifier = Modifier.padding(top = 8.dp))
+            count == 0 -> Text("No map files in that folder.", color = AccentRed, fontSize = 12.sp,
+                modifier = Modifier.padding(top = 8.dp))
+        }
+    }
 }
 
 /** Settings > Gear luas: the folder your luas live in, and which of them to use. */

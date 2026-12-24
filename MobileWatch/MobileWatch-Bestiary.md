@@ -1,6 +1,6 @@
 # MobileWatch — the complete bestiary
 
-Generated 2026-08-16 from `mobs.json`. **6,810 monsters** across **202 families** in **21 ecosystems**, **1,592 ability definitions**. 2,582 are flagged notorious monsters; 5,997 have at least one zone recorded.
+Generated 2026-12-23 from `mobs.json`. **6,834 monsters** across **202 families** in **21 ecosystems**, **1,592 ability definitions**. 2,606 are flagged notorious monsters; 6,021 have at least one zone recorded.
 
 This is the whole record in one file — nothing here is summarised or truncated. Part 1 is every ability definition, Part 2 is every monster.
 
@@ -161,7 +161,7 @@ Area-of-effect damage plus Attack Down (-50%).
 - Type: Magical · Element: Water · Target: AoE
 - Effects: Damage, Attack Down
 - Notes: Removes all shadows.
-- Used by: 90 monsters
+- Used by: 91 monsters
 
 ### Acid Spray
 Deals damage to targets in a fan-shaped area of effect. Additional effect: Poison
@@ -558,7 +558,7 @@ Drains HP from players in an area of effect around the monster. The user gains a
 
 - Type: Physical · Element: Dark · Target: AoE
 - Effects: HP Drain, Intimidation
-- Used by: 14 monsters
+- Used by: 15 monsters
 
 ### Atropine Spore
 Cone-shaped magical damage. Additional effect: Sleep, Paralyze, and Silence.
@@ -665,7 +665,7 @@ Cone-shaped breath: damage plus Slow, Poison, Silence, Paralyze, Weight, Bind, a
 - Type: Breath · Element: Earth · Target: Cone AoE · Range: Cone
 - Effects: Slow, Poison, Silence, Paralysis, Weight, Bind, Blind
 - Notes: Ignores shadows.
-- Used by: 45 monsters
+- Used by: 46 monsters
 
 ### Bai Wing
 A dust storm deals damage to enemies within a very wide area of effect. Additional effect: Slow
@@ -747,7 +747,7 @@ Reduces the target to critical HP and resets enmity. Similar to Throat Stab.
 - Type: Physical · Target: Single
 - Effects: Critical Damage, Enmity Reset
 - Notes: Reduces target to critical HP and resets enmity.
-- Used by: 7 monsters
+- Used by: 8 monsters
 
 ### Barrier Tusk
 Grants the user Defense Bonus (+50%) and resistance to all elements (+120). Undispellable.
@@ -815,7 +815,7 @@ Self-centered AoE used at low HP: reduces the user’s own remaining HP to 1 whi
 - Type: Physical · Target: AoE
 - Effects: Reduces own HP to 1, Gravity, Encumbrance, Weight, Knockback
 - Notes: Usually used under 35% HP; very long ready time.
-- Used by: 5 monsters
+- Used by: 6 monsters
 
 ### Beatdown
 Lays the smackdown on a single target. Additional effect: Bind
@@ -935,7 +935,7 @@ Single-hit physical damage to one player.
 
 - Type: Physical · Target: Single · Range: 1P
 - Notes: Consumes 1 shadow. Nightmare Crabs use an enhanced version that ignores shadows.
-- Used by: 113 monsters
+- Used by: 114 monsters
 
 ### Bilgestorm
 AoE physical damage with Defense Down, Attack Down, and Accuracy Down.
@@ -1041,7 +1041,7 @@ AoE that inflicts Silence, Paralysis and Blind.
 
 - Type: Magical · Target: AoE · Range: AoE
 - Effects: Silence, Paralysis, Blindness
-- Used by: 20 monsters
+- Used by: 21 monsters
 
 ### Blank Gaze
 Gaze attack that inflicts Paralysis.
@@ -1184,7 +1184,7 @@ Drains HP from a single player.
 - Type: Magical · Element: Dark · Target: Single · Range: 1P
 - Effects: HP Drain
 - Notes: Bypasses shadows, but does not remove them. Tiyanak's Blood Drain regularly does 1k to non-tanks.
-- Used by: 87 monsters
+- Used by: 88 monsters
 
 ### Blood Saber
 Drains HP from players in range.
@@ -1230,7 +1230,7 @@ Single-target physical attack that drains HP equal to the damage dealt.
 
 - Type: Physical · Target: Single
 - Effects: HP Drain
-- Used by: 20 monsters
+- Used by: 21 monsters
 
 ### Bloody Claw
 Single-target HP drain that also absorbs one of the target's status enhancements; bypasses shadows. Used only while standing.
@@ -1335,7 +1335,7 @@ Conal physical barrage inflicting Gravity and Max HP Down (-60%).
 
 - Type: Physical · Target: Cone
 - Effects: Damage, Gravity, Max HP Down (-60%)
-- Used by: 5 monsters
+- Used by: 6 monsters
 
 ### Booby Prize
 Inflicts one randomly chosen debuff on targets in an area of effect.
@@ -1385,7 +1385,7 @@ Single-target damage plus INT Down.
 - Type: Magical · Element: Dark · Target: Single · Range: 1P
 - Effects: Damage, INT Down
 - Notes: Bypasses shadows, but does not remove them.
-- Used by: 89 monsters
+- Used by: 90 monsters
 
 ### Brain Freeze
 Deals damage in a frontal cone. Additional effect: Amnesia.
@@ -1473,7 +1473,7 @@ Grants the crab a Shell effect: -50% magic damage taken, 3 minutes.
 - Type: Buff · Target: Self · Range: Self
 - Effects: Shell
 - Notes: Nightmare Crabs use an enhanced version that applies a Magic Defense Boost that cannot be dispelled.
-- Used by: 114 monsters
+- Used by: 115 monsters
 
 ### Bubble Shower
 Water-based damage to players around the crab, proportional to its current HP (about HP/16). Additional effect: STR Down (-10 STR, decays 1 per 9s).
@@ -1481,7 +1481,7 @@ Water-based damage to players around the crab, proportional to its current HP (a
 - Type: Magical · Element: Water · Target: AoE · Range: Less than 15'
 - Effects: STR Down
 - Notes: Bypasses shadows, but does not remove them. A "Breath Weapon": damage scales with the crab's remaining HP, capped around 200 from standard crabs. Area/Target: AoE centred on the monster.
-- Used by: 114 monsters
+- Used by: 115 monsters
 
 ### Bugle Call
 Self-targeted buff — raises a Bio aura around the imp and may grant a secondary buff.
@@ -1547,7 +1547,7 @@ Conal physical attack with knockback and an additional Petrifaction effect.
 
 - Type: Physical · Target: Cone
 - Effects: Damage, Knockback, Petrification
-- Used by: 5 monsters
+- Used by: 6 monsters
 
 ### Calcifying Deluge
 Deals damage (~600) and Petrifies targets in a long-range cone.
@@ -2068,7 +2068,7 @@ Damage in an area of effect around itself. Additional effects: Attack Down (-33%
 
 - Type: Magical · Element: Water · Target: AoE · Range: AoE
 - Effects: Damage, Attack Down, Defense Down
-- Used by: 16 monsters
+- Used by: 17 monsters
 
 ### Cosmic Breath
 Front conal breath for moderate damage with Plague and Attack Down.
@@ -2090,7 +2090,7 @@ Deals damage to players in a cone-shaped area with Max HP Down (-25%).
 
 - Type: Physical · Target: Cone AoE · Range: Cone
 - Effects: Max HP Down
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Crashing Thunder
 Lightning-based magic damage to players around the monster. Additional effect: Knockback. The monster gains the thunder wing aura.
@@ -2104,7 +2104,7 @@ AoE dark damage with Bind, Bio, and Paralyze.
 
 - Type: Magical · Element: Dark · Target: AoE
 - Effects: Damage, Bind, Bio, Paralyze
-- Used by: 24 monsters
+- Used by: 25 monsters
 
 ### Crippling Agony
 Damage, Bind, and Knockback.
@@ -2170,7 +2170,7 @@ Deals 2-hit damage to a single target. The attack carries a +50% Attack bonus.
 - Type: Physical · Target: Single · Range: 1P
 - Effects: Damage
 - Notes: Consumes 2 shadows.
-- Used by: 41 monsters
+- Used by: 42 monsters
 
 ### Cross Reaver
 Cone attack dealing heavy physical damage (~500-900).
@@ -2557,7 +2557,7 @@ Area-of-effect damage plus Silence. Gains a poison aura (-13 HP/tick).
 - Type: Magical · Element: Water · Target: AoE
 - Effects: Damage, Silence, Poison
 - Notes: Removes all shadows.
-- Used by: 17 monsters
+- Used by: 18 monsters
 
 ### Deadeye
 Lowers the defense and magic defense of players in a frontal cone.
@@ -2674,7 +2674,7 @@ Deals water damage to players in a cone-shaped area with a full Dispel, Knockbac
 
 - Type: Magical · Element: Water · Target: Cone AoE · Range: Cone
 - Effects: Dispel, Zombie
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Debilitating Surge
 - Target: AoE
@@ -2871,7 +2871,7 @@ Drains HP from a single player.
 - Type: Physical · Element: Dark · Target: Single · Range: 1P
 - Effects: HP Drain
 - Notes: Consumes 1 shadow.
-- Used by: 96 monsters
+- Used by: 97 monsters
 
 ### Dignified Awe
 AoE. Additional effects: Amnesia and Bind.
@@ -3042,7 +3042,7 @@ AoE physical charge dealing damage, dispelling buffs, and lowering Defense and M
 
 - Type: Physical · Target: AoE
 - Effects: Damage, Dispel, Defense Down, Magic Defense Down, Knockback
-- Used by: 6 monsters
+- Used by: 7 monsters
 
 ### Divine Favor
 Removes status ailments from the caster.
@@ -3152,7 +3152,7 @@ Drains HP from a single target.
 - Type: Magical · Element: Dark · Target: Single · Range: 1P
 - Effects: HP Drain
 - Notes: Consumes 1 shadow.
-- Used by: 89 monsters
+- Used by: 90 monsters
 
 ### Draw In
 Pulls its current target, and every party member holding hate, to the user.
@@ -3459,7 +3459,7 @@ Deals earth damage to enemies in an area with additional Slow. Removes all shado
 
 - Type: Magical · Element: Earth · Target: AoE
 - Effects: Slow
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Emetic Discharge
 Transfers all ailments to another player.
@@ -3514,7 +3514,7 @@ Deals area damage. Additional effects: Paralysis, Bind, and Defense Down.
 
 - Type: Physical · Target: AoE
 - Effects: Paralysis, Bind, Defense Down
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Enervation
 - Target: AoE · Range: Casting range 11'
@@ -3838,7 +3838,7 @@ The monster grants itself an Evasion Bonus (+25).
 - Type: Buff · Target: Self
 - Effects: Evasion Bonus
 - Notes: Duration varies with TP (3~10 minutes). Shared by the standard and the enhanced NM sets - it is not swapped out.
-- Used by: 35 monsters
+- Used by: 36 monsters
 
 ### Feather Storm
 - Effects: Poison
@@ -4065,7 +4065,7 @@ Area-of-effect Sleep; also charms nearby Bees.
 
 - Type: Magical · Target: AoE
 - Effects: Sleep
-- Used by: 18 monsters
+- Used by: 19 monsters
 
 ### Fluid Spread
 Splashes liquid around in a 10' area of effect. Damage with a 50% attack bonus.
@@ -4073,7 +4073,7 @@ Splashes liquid around in a 10' area of effect. Damage with a 50% attack bonus.
 - Type: Physical · Target: AoE · Range: 10' radial
 - Effects: Damage
 - Notes: Consumes 3 shadows.
-- Used by: 96 monsters
+- Used by: 97 monsters
 
 ### Fluid Toss
 Lobs a ball of liquid at a single player. Damage with a 100% attack bonus.
@@ -4081,7 +4081,7 @@ Lobs a ball of liquid at a single player. Damage with a 100% attack bonus.
 - Type: Physical · Target: Single · Range: 15'
 - Effects: Damage
 - Notes: Consumes 1 shadow. Damage appears to vary with TP.
-- Used by: 96 monsters
+- Used by: 97 monsters
 
 ### Fluorescence
 Self-buff. Gains Boost; its next attack deals roughly four times damage.
@@ -4152,7 +4152,7 @@ Cone-shaped damage plus Gravity and Drown (-41 STR, -14 HP/tick).
 - Type: Magical · Element: Water · Target: Cone AoE · Range: Cone
 - Effects: Damage, Gravity, Drown
 - Notes: Removes all shadows. U Bnai's version is single-target and inflicts Blind instead of Gravity/Drown.
-- Used by: 17 monsters
+- Used by: 18 monsters
 
 ### Fountain
 A frontal attack that deals water damage.
@@ -4327,7 +4327,7 @@ Damage with Knockback to a single player. Can critical hit. Has a 50% attack bon
 - Type: Physical · Target: Single · Range: 1P
 - Effects: Damage, Knockback
 - Notes: Consumes 1 shadow.
-- Used by: 62 monsters
+- Used by: 63 monsters
 
 ### Fulmination
 Massive AoE Lightning (Thunder) damage (600-1100) with Stun and potent Paralysis.
@@ -4348,7 +4348,7 @@ Damage in a frontal cone. Additional effects: Weight and Encumbrance (30~45s).
 - Type: Magical · Element: Water · Target: Cone AoE · Range: Cone
 - Effects: Damage, Weight, Encumbrance
 - Notes: Bypasses shadows, but does not remove them. Prevents equipment from being changed; it used to also strip equipment from the target, which was removed in the October 7th 2014 update because losing iLvl gear was too powerful.
-- Used by: 16 monsters
+- Used by: 17 monsters
 
 ### Gaea Stream
 Inflicts damage to a single target.
@@ -4400,7 +4400,7 @@ Lobs a long-range acid bomb at a single player. Damage and Attack Down (-50% att
 
 - Type: Magical · Element: Water · Target: Single · Range: 1P
 - Effects: Damage, Attack Down
-- Used by: 62 monsters
+- Used by: 63 monsters
 
 ### Gates of Hades
 Deals fire damage to enemies within an area of effect. Additional effect: Burn and INT Down.
@@ -4503,7 +4503,7 @@ Damage to a single player.
 - Type: Physical · Target: Single · Range: 1P
 - Effects: Stun, Knockback
 - Notes: Consumes 1 shadow. NMs and Gaganas use Dread Dive instead.
-- Used by: 20 monsters
+- Used by: 21 monsters
 
 ### Glittering Ruby
 - Target: AoE
@@ -4533,7 +4533,7 @@ Inflicts damage equal to 45%~55% of the target's HP.
 
 - Type: Physical · Target: Single · Range: Melee
 - Notes: Bypasses shadows without removing them.
-- Used by: 25 monsters
+- Used by: 26 monsters
 
 ### Gnash 'n Guttle
 Cone-shaped attack that inflicts Max HP Down (-50%).
@@ -4830,7 +4830,7 @@ Gains Evasion Bonus (+25, 3~5 minutes).
 
 - Type: Buff · Target: Self · Range: Self
 - Effects: Evasion Bonus
-- Used by: 41 monsters
+- Used by: 42 monsters
 
 ### Harden Shell
 The user gains Defense Bonus.
@@ -5285,7 +5285,7 @@ Inflicts Sleep (2~3 min) on targets facing the user. The enhanced version used b
 - Type: Magical · Element: Dark · Target: AoE · Range: Less than 18.
 - Effects: Sleep I
 - Notes: Condition: lanterns attached to the Orobon. Bypasses shadows without removing them. Destroying the lanterns locks access to it (Nerrivik).
-- Used by: 25 monsters
+- Used by: 26 monsters
 
 ### Hypnogenesis
 Deals dark damage (a large single-target hit, or an AoE Throat Stab depending on the caster).
@@ -5435,7 +5435,7 @@ Deals damage to a single target. Additional effect: Paralysis.
 - Type: Physical · Target: Single · Range: 1P
 - Effects: Paralysis
 - Notes: Ignores shadows.
-- Used by: 45 monsters
+- Used by: 46 monsters
 
 ### Impalement
 Impales a single target, leaving it near death. Additional effect: Slow + resets enmity
@@ -5450,7 +5450,7 @@ Gains a Defense Boost and a Magic Evasion boost.
 - Type: Buff · Target: Self · Range: Self
 - Effects: Defense Boost, Evasion Boost
 - Notes: On Faded Craklaw it instead provides short-term MAGICAL DAMAGE IMMUNITY and cannot be dispelled.
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Implosion
 Channels a wave of negative energy, damaging all targets in very wide area of effect.
@@ -5536,7 +5536,7 @@ Conal debuff attack. Inflicts damage plus Slow, Gravity, and HP and MP Down.
 - Type: Magical · Target: Cone
 - Effects: Damage, HP Down, MP Down, Slow, Gravity
 - Notes: Raskovniche's version is -50% HP Down / -50% MP Down / -50% Slow. Morseiu's potency is based somewhat on its endrain potency.
-- Used by: 8 monsters
+- Used by: 9 monsters
 
 ### Infected Illusion
 AoE Charm. Only used after Dryad's Kiss.
@@ -5558,7 +5558,7 @@ Self-buff. Grants Haste, Stoneskin, Attack Boost, Defense Boost, Magic Attack Bo
 - Type: Buff · Target: Self
 - Effects: Haste, Stoneskin, Attack Boost, Defense Boost, Magic Atk Boost, Magic Def Boost
 - Notes: Dispel it if you can - Gogmagog's page recommends it specifically.
-- Used by: 14 monsters
+- Used by: 15 monsters
 
 ### Infernal Deliverance
 AoE damage plus Stun. Ignores Utsusemi.
@@ -5610,7 +5610,7 @@ Deals dark damage in a frontal cone. Additional effect: Blind (-80 Accuracy, 30~
 - Type: Magical · Element: Dark · Target: Cone AoE · Range: Unknown cone
 - Effects: Damage, Blind
 - Notes: Bypasses shadows, but does not remove them.
-- Used by: 41 monsters
+- Used by: 42 monsters
 
 ### Insipid Nip
 Single-target physical damage that absorbs a random attribute from the target.
@@ -6055,7 +6055,7 @@ Deals water damage in an area of effect. Additional effect: STR Down (-10, decay
 - Type: Magical · Element: Water · Target: AoE · Range: Unknown radial
 - Effects: Damage, STR Down
 - Notes: Removes all shadows. Iku-Turso gains a Silence aura after using it, and Bakunawa uses it the moment it spawns to summon its two Kanavid adds.
-- Used by: 41 monsters
+- Used by: 42 monsters
 
 ### Magic Barrier
 Grants a temporary immunity to magic (60s).
@@ -6195,7 +6195,7 @@ Drains MP from a single player.
 - Type: Magical · Element: Dark · Target: Single · Range: 1P
 - Effects: MP Drain
 - Notes: CoP/ToAU areas only. Bypasses shadows, but does not remove them.
-- Used by: 87 monsters
+- Used by: 88 monsters
 
 ### Material Fend
 Increases evasion.
@@ -6293,14 +6293,14 @@ Grants the crab a weak Stoneskin effect (about 25 HP).
 - Type: Buff · Target: Self · Range: Self
 - Effects: Stoneskin
 - Notes: NMs using it have a greatly enhanced potency.
-- Used by: 113 monsters
+- Used by: 114 monsters
 
 ### Metamorphic Blast
 Delivers a frontal (conal) area attack with knockback. Additional effect: Rasp.
 
 - Type: Physical · Target: Cone AoE
 - Effects: Rasp, Knockback
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Meteor Strike
 Blood Pact: Rage. A fire-based attack that ignores shadows.
@@ -6441,7 +6441,7 @@ Wind-based magic damage in a fan-shaped area of effect. Additional effects: Disp
 - Type: Magical · Element: Wind · Target: Cone AoE · Range: Cone
 - Effects: Dispel
 - Notes: Removes all shadows.
-- Used by: 7 monsters
+- Used by: 8 monsters
 
 ### Moonlight Veil
 AoE dark magic damage with Terror. Spawns a Dark Gyve. On the ★ battlefield it also inflicts Magic Defense Down.
@@ -6508,7 +6508,7 @@ Drains MP from a single player.
 - Type: Magical · Element: Dark · Target: Single · Range: 1P
 - Effects: MP Drain
 - Notes: Bypasses shadows, but does not remove them.
-- Used by: 62 monsters
+- Used by: 63 monsters
 
 ### MP Drainkiss
 Drains MP from a single target.
@@ -6516,7 +6516,7 @@ Drains MP from a single target.
 - Type: Magical · Element: Dark · Target: Single · Range: 1P
 - Effects: MP Drain
 - Notes: Bypasses shadows, but does not remove them.
-- Used by: 89 monsters
+- Used by: 90 monsters
 
 ### Mucilaginous Ooze
 Inflicts Slow and a long Encumbrance (60~90s) in an area of effect.
@@ -6524,7 +6524,7 @@ Inflicts Slow and a long Encumbrance (60~90s) in an area of effect.
 - Type: Magical · Target: AoE · Range: AoE
 - Effects: Slow, Encumbrance
 - Notes: Bypasses shadows, but does not remove them. The Encumbrance used to also strip equipment from the target, which was removed in the October 7th 2014 update because losing iLvl gear was too powerful.
-- Used by: 15 monsters
+- Used by: 16 monsters
 
 ### Mucus Spread
 Splashes a slowing mucus around in a 10' area of effect.
@@ -6569,7 +6569,7 @@ Grants an undispellable attack bonus that decays over time, plus a brief window 
 - Type: Enhancing · Target: Self · Range: Self
 - Effects: Attack Boost
 - Notes: Separates the Chapuli's two TP-move modes.
-- Used by: 14 monsters
+- Used by: 15 monsters
 
 ### Necrobane
 AoE that inflicts Paralysis and Curse.
@@ -6592,7 +6592,7 @@ AoE dark damage with Blind, Curse, and Paralyze.
 
 - Type: Magical · Element: Dark · Target: AoE
 - Effects: Damage, Blind, Curse, Paralyze
-- Used by: 24 monsters
+- Used by: 25 monsters
 
 ### Necrotic Wave
 Inflicts damage, curse, and bind.
@@ -6607,7 +6607,7 @@ Conal water attack.
 - Type: Magical · Element: Water · Target: Cone
 - Effects: Damage, Poison
 - Notes: Removes all shadows.
-- Used by: 9 monsters
+- Used by: 10 monsters
 
 ### Needleshot
 Single-target physical damage.
@@ -6635,7 +6635,7 @@ Conal water attack.
 - Type: Magical · Element: Water · Target: Cone
 - Effects: Damage, Weight, Drown
 - Notes: Removes all shadows.
-- Used by: 8 monsters
+- Used by: 9 monsters
 
 ### Nerve Gas
 Deals damage in an area of effect with an additional Curse (HP/MP -50%) and Poison (~20 HP/tick).
@@ -6982,7 +6982,7 @@ Deals earth damage in an area of effect. Additional effects: Silence, Slow, Blin
 
 - Type: Magical · Element: Earth · Target: AoE
 - Effects: Silence, Slow, Blindness, Evasion Down
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Orthopterror
 High physical damage in a cone-shaped area with Knockback and Terror.
@@ -7107,7 +7107,7 @@ Conal physical damage with a potent Paralyze.
 
 - Type: Physical · Target: Cone
 - Effects: Damage, Paralyze
-- Used by: 24 monsters
+- Used by: 25 monsters
 
 ### Parry
 - Target: Self
@@ -7160,7 +7160,7 @@ Five-hit physical damage to a single player. Additional effect: Amnesia (~5 seco
 - Type: Physical · Target: Single · Range: 1P
 - Effects: Amnesia
 - Notes: Consumes 5 shadows.
-- Used by: 7 monsters
+- Used by: 8 monsters
 
 ### Penumbral Impact
 Deals damage to a single target. Potency increases by 50% at night.
@@ -7214,7 +7214,7 @@ Cone-shaped damage plus Plague (-50 TP/tick, -8 MP/tick), Blind (-50), and Magic
 
 - Type: Magical · Element: Dark · Target: Cone AoE · Range: Cone
 - Effects: Damage, Plague, Blind, Magic Defense Down
-- Used by: 17 monsters
+- Used by: 18 monsters
 
 ### Petal Pirouette
 Area-of-effect TP reduction.
@@ -7632,7 +7632,7 @@ Damage in a frontal cone. Additional effects: Bio (-15 HP/tick, -10% attack) and
 - Type: Magical · Element: Water · Target: Cone AoE · Range: Cone
 - Effects: Damage, Bio, Max HP Down
 - Notes: Removes all shadows. The Bio component is roughly equivalent to Bio II.
-- Used by: 16 monsters
+- Used by: 17 monsters
 
 ### Putrid Breath
 Area-of-effect damage.
@@ -7924,7 +7924,7 @@ Gains Regen.
 - Type: Buff · Target: Self · Range: Self
 - Effects: Regen
 - Notes: Restores 5~8 HP per tick for about 5 minutes.
-- Used by: 130 monsters
+- Used by: 132 monsters
 
 ### Regurgitated Swarm
 Deals damage to players in an area of effect. Additional effect: Paralysis.
@@ -7960,7 +7960,7 @@ Water-based AoE damage, and dispels 2-3 status enhancements.
 - Type: Magical · Element: Water · Target: AoE · Range: 10'
 - Effects: Dispel
 - Notes: Removes all shadows. Area/Target: AoE centred on the monster.
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Rending Talons
 Physical damage with knockback.
@@ -8139,7 +8139,7 @@ Area-of-effect Magic Accuracy Down and Accuracy Down.
 
 - Type: Magical · Target: AoE
 - Effects: Magic Acc Down, Accuracy Down
-- Used by: 18 monsters
+- Used by: 19 monsters
 
 ### Royal Bash
 An enhanced Shield Bash: single-target damage and Stun.
@@ -8245,7 +8245,7 @@ Cone-shaped breath: damage plus Blind.
 - Type: Breath · Element: Earth · Target: Cone AoE · Range: Cone
 - Effects: Damage, Blind
 - Notes: Bypasses shadows, but does not remove them.
-- Used by: 89 monsters
+- Used by: 90 monsters
 
 ### Sand Shield
 Applies a sand barrier to increase defense.
@@ -8291,7 +8291,7 @@ Area-of-effect damage and Accuracy Down (-25 accuracy, 3 min).
 - Type: Magical · Element: Earth · Target: AoE · Range: AoE
 - Effects: Damage, Accuracy Down
 - Notes: Removes all shadows.
-- Used by: 64 monsters
+- Used by: 65 monsters
 
 ### Sandspray
 Deals damage to players in a frontal cone. Additional effect: Blindness and Accuracy Down (-100).
@@ -8312,7 +8312,7 @@ Physical damage to a single target with Knockback and Max HP Down (~10%).
 
 - Type: Physical · Target: Single · Range: 1P
 - Effects: Max HP Down
-- Used by: 14 monsters
+- Used by: 15 monsters
 
 ### Sanngetall
 Dispels all songs and rolls from targets in a 15' area of effect.
@@ -8340,7 +8340,7 @@ Deals water damage to players in a cone-shaped area with Burn (~30/tic), Knockba
 
 - Type: Breath · Element: Water · Target: Cone AoE · Range: Cone
 - Effects: Burn
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Scapula Beam
 Deals magic damage to targets in an area of effect. Additional effect: All Stats Down (-80%). Removes all shadows.
@@ -8375,7 +8375,7 @@ Grants the crab a Defense Bonus: base defense x2 for 1 minute.
 - Type: Buff · Target: Self · Range: Self
 - Effects: Defense Boost
 - Notes: Overwrites any existing Defense Down (e.g. Acid Bolts) and is likewise overwritten by a new Defense Down. Nightmare Crabs use an enhanced version that directly reduces physical damage by ~90% and cannot be dispelled.
-- Used by: 114 monsters
+- Used by: 115 monsters
 
 ### Scorching Lash
 Deals heavy damage to targets behind user.
@@ -8412,7 +8412,7 @@ Damage to a single player.
 - Type: Physical · Target: Single · Range: 1P
 - Effects: Blind
 - Notes: Consumes 1 shadow. NMs and Gaganas use Blind Vortex instead.
-- Used by: 20 monsters
+- Used by: 21 monsters
 
 ### Scream
 Area-of-effect MND Down (~-25%, decays over 3 min). Additional effect: Terror.
@@ -8495,7 +8495,7 @@ Deals damage in a frontal cone (HP x 0.125, capped at 500 damage for non-NMs). A
 - Type: Breath · Element: Water · Target: Cone AoE · Range: Unknown cone
 - Effects: Slow
 - Notes: Slow effect is equivalent to Slow II. Bypasses shadows without removing them.
-- Used by: 25 monsters
+- Used by: 26 monsters
 
 ### Secretion
 The user gains Evasion Bonus.
@@ -8539,7 +8539,7 @@ Single-target physical damage. Additional effect: Defense Down (~-33%).
 
 - Type: Physical · Target: Single
 - Effects: Defense Down
-- Used by: 19 monsters
+- Used by: 20 monsters
 
 ### Seeping Dread
 Area-of-effect Terror.
@@ -8561,7 +8561,7 @@ Deals damage and knockback to targets in a 10' area of effect. Can critical hit.
 
 - Type: Physical · Target: AoE · Range: 10'
 - Notes: Removes three shadows.
-- Used by: 26 monsters
+- Used by: 27 monsters
 
 ### Seismohammer
 Swings the hammer right at a single target. Additional effect: Petrifaction
@@ -8596,7 +8596,7 @@ Explodes for damage based on remaining HP (HP * 1/3) to targets in an area of ef
 Deals physical damage to players in a narrow cone-shaped area with Knockback.
 
 - Type: Physical · Target: Cone AoE · Range: Cone
-- Used by: 14 monsters
+- Used by: 15 monsters
 
 ### Serpentine Tail
 Deals physical damage to a player holding hate from behind.
@@ -8970,7 +8970,7 @@ Single-target physical damage with Choke.
 
 - Type: Physical · Target: Single · Range: Melee
 - Effects: Choke
-- Used by: 20 monsters
+- Used by: 21 monsters
 
 ### Slicing Sickle
 Cone-shaped physical damage with Knockback and Defense Down.
@@ -9162,7 +9162,7 @@ Absorbs one buff at random from a single player.
 - Type: Magical · Target: Single · Range: 1P
 - Effects: Dispel
 - Notes: Goes through shadows — bypasses them, but does not remove them. Tiyanak uses it almost exclusively below 25% HP.
-- Used by: 87 monsters
+- Used by: 88 monsters
 
 ### Soul Douse
 Frontal conal breath damage with an additional Doom effect.
@@ -9213,7 +9213,7 @@ AoE roar dealing damage and Terror; the user gains a shield granting temporary i
 
 - Type: Physical · Target: AoE
 - Effects: Damage, Terror, Self: 0 damage from one physical damage type (shield)
-- Used by: 5 monsters
+- Used by: 6 monsters
 
 ### Sound Blast
 Inflicts INT Down (-10 INT, decays, 3 min) on players around the monster.
@@ -9229,7 +9229,7 @@ Inflicts Silence on players.
 - Type: Magical · Element: Wind · Target: Single · Range: 1P
 - Effects: Silence
 - Notes: Bypasses shadows, but does not remove them. AREA DIFFERS BY FAMILY: the Cockatrice version is conical and silences for 1~2 min; the Worm version is single target (1P) for 30~90s, except Nightmare Worm, which is conical. The Nightmare Cockatrice inflicts Mute instead of Silence.
-- Used by: 90 monsters
+- Used by: 91 monsters
 
 ### Sovereign's Edict
 Grants a magic shield for 15 seconds and causes every other Velkk to use its one-hour ability.
@@ -9519,7 +9519,7 @@ Area-of-effect bomb toss.
 - Type: Magical · Element: Earth · Target: AoE
 - Effects: Damage, Blind, Paralyze
 - Notes: Removes all shadows.
-- Used by: 9 monsters
+- Used by: 10 monsters
 
 ### Stinking Gas
 Inflicts VIT Down (-10 VIT, decaying 1 per 15 seconds) on players in an area of effect.
@@ -9556,7 +9556,7 @@ Threefold damage to players in an area of effect.
 
 - Type: Magical · Element: Wind · Target: AoE · Range: 15' AoE
 - Notes: Removes all shadows. NMs and Gaganas normally use Dread Wind instead, but Suzaku, Vedrfolnir, Zduhac and Picolaton keep it.
-- Used by: 24 monsters
+- Used by: 25 monsters
 
 ### Strap Cutter
 Removes and disables several (3-5) random equipment slots for a period of time.
@@ -9609,7 +9609,7 @@ Deals damage to players in a cone. Additional effects: Knockback and Dispel (rem
 
 - Type: Physical · Target: Cone AoE · Range: Conal
 - Effects: Damage, Knockback, Dispel
-- Used by: 14 monsters
+- Used by: 15 monsters
 
 ### Stygian Sphere
 Restores roughly 2,000 HP to the user and removes all enfeebling effects.
@@ -9639,7 +9639,7 @@ Deals damage based on the target’s remaining HP in an area of effect, with a v
 
 - Type: Breath · Target: AoE
 - Effects: Gravity
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Subjugating Slash
 Cone damage with Knockback that dispels up to 3 enhancements. On the ★ battlefield it instead resets enmity and deals a large % of Max HP.
@@ -9654,7 +9654,7 @@ Inflicts Defense Down (-25%, 90~180s) on targets in an area of effect.
 - Type: Magical · Element: Wind · Target: AoE · Range: AoE
 - Effects: Defense Down
 - Notes: CoP/ToAU areas only. Bypasses shadows, but does not remove them.
-- Used by: 87 monsters
+- Used by: 88 monsters
 
 ### Suction
 Single-target damage plus Stun.
@@ -9662,7 +9662,7 @@ Single-target damage plus Stun.
 - Type: Physical · Target: Single · Range: 1P
 - Effects: Damage, Stun
 - Notes: Consumes 1 shadow.
-- Used by: 89 monsters
+- Used by: 90 monsters
 
 ### Suctorial Tentacle
 Inflicts Poison and Bind on a single target.
@@ -9700,7 +9700,7 @@ Water-based AoE damage dealing 60% of the target's maximum HP, and applies Magic
 - Type: Magical · Element: Water · Target: AoE · Range: 10'
 - Effects: Magic Defense Down
 - Notes: Bypasses shadows, but does not remove them. The damage IS reduced by Magic Damage Taken. On Marmorkrebs it is manageable with Sulpor Valiance, but Riptide Eupnea's Max HP Down followed by Sundering Snip is a guaranteed KO on the tank if the Max HP Down is not removed in time. Area/Target: AoE centred on the monster.
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Supernova
 20' AoE magical damage with a 10-count Doom.
@@ -9716,7 +9716,7 @@ Inflicts Accuracy Down on targets in an area of effect.
 - Type: Magical · Element: Earth · Target: AoE · Range: AoE
 - Effects: Accuracy Down
 - Notes: ToAU areas only. Bypasses shadows, but does not remove them.
-- Used by: 85 monsters
+- Used by: 86 monsters
 
 ### Swath of Silence
 - Target: Self
@@ -9735,7 +9735,7 @@ Delivers a twofold attack. Additional effect: Decreases defense.
 
 - Type: Physical · Target: Cone
 - Effects: Damage, Defense Down
-- Used by: 7 monsters
+- Used by: 8 monsters
 
 ### Sweeping Somnolence
 Area-of-effect damage.
@@ -9749,7 +9749,7 @@ Puts all targets in a fan-shaped area to sleep.
 - Type: Breath · Target: Cone AoE · Range: Cone
 - Effects: Sleep
 - Notes: Ignores shadows.
-- Used by: 44 monsters
+- Used by: 45 monsters
 
 ### Swift Blade
 Single-target sword weapon skill.
@@ -9767,7 +9767,7 @@ Damage to players in a fan-shaped area of effect. Additional effects: Defense Do
 - Type: Physical · Target: Cone AoE · Range: Cone
 - Effects: Defense Down, Magic Defense Down
 - Notes: Consumes 3 shadows.
-- Used by: 7 monsters
+- Used by: 8 monsters
 
 ### Sylvan Slumber
 Gaze that puts all targets in a 10' radius to sleep.
@@ -9859,7 +9859,7 @@ Deals damage to enemies in an area with Defense Down (-50%) and Knockback.
 
 - Type: Physical · Target: AoE
 - Effects: Defense Down
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Tainting Breath
 Charm. Melancholic Moira gains access to it below 50% HP.
@@ -9934,7 +9934,7 @@ A 3-hit physical AoE that inflicts Choke.
 
 - Type: Physical · Target: AoE
 - Effects: Choke
-- Used by: 14 monsters
+- Used by: 15 monsters
 
 ### Telsonic Tempest
 Inflicts Encumbrance on targets in range.
@@ -9957,7 +9957,7 @@ AoE wind damage with Knockback.
 
 - Type: Magical · Element: Wind · Target: AoE · Range: AoE
 - Effects: Knockback
-- Used by: 20 monsters
+- Used by: 21 monsters
 
 ### Temporal Shift
 Inflicts Stun on nearby targets.
@@ -9999,7 +9999,7 @@ Deals 1-hit damage to a single target. Can critical hit.
 - Type: Physical · Target: Single · Range: 1P
 - Effects: Damage
 - Notes: Consumes one shadow.
-- Used by: 41 monsters
+- Used by: 42 monsters
 
 ### Tepal Twist
 Area-of-effect Max HP Down.
@@ -10021,7 +10021,7 @@ AoE that inflicts Doom (30-second timer).
 
 - Type: Magical · Element: Dark · Target: AoE
 - Effects: Doom
-- Used by: 24 monsters
+- Used by: 25 monsters
 
 ### Terminal Sting
 Delivers a Final Sting like attack that sacrifices the bee which can deal a great amount of damage. (Used by Chasmic Hornet).
@@ -10157,7 +10157,7 @@ Five-hit physical attack.
 - Type: Physical · Target: Single
 - Effects: Damage, Stun
 - Notes: Consumes 5 shadows.
-- Used by: 9 monsters
+- Used by: 10 monsters
 
 ### Tidal Dive
 AoE physical damage.
@@ -10299,7 +10299,7 @@ Drains 50% of a single target's TP.
 - Type: Magical · Element: Dark · Target: Single · Range: 1P
 - Effects: TP Drain
 - Notes: Bypasses shadows, but does not remove them.
-- Used by: 89 monsters
+- Used by: 90 monsters
 
 ### Train Fall
 Deals damage equal to six times base damage to a single player and drains HP for an equal amount.
@@ -10351,7 +10351,7 @@ Area-of-effect damage and DEX Down (-10 DEX, 3 min).
 - Type: Magical · Element: Earth · Target: AoE · Range: AoE
 - Effects: Damage, DEX Down
 - Notes: Removes all shadows. Radial, centered on the worm.
-- Used by: 63 monsters
+- Used by: 64 monsters
 
 ### Tribulation
 AoE (10') that inflicts Blind (-100 Acc, ~2min) and Bio III (-30 to -39 HP/tick, ~2min).
@@ -10386,7 +10386,7 @@ Three-hit damage to a single player.
 
 - Type: Physical · Target: Single · Range: 1P
 - Notes: Consumes 3 shadows. NMs and Gaganas use Giga Scream instead.
-- Used by: 20 monsters
+- Used by: 21 monsters
 
 ### Triple Reversal
 Drains HP from a single player.
@@ -10487,7 +10487,7 @@ Inflicts Evasion Down (-25, 120~180s) on targets in an area of effect.
 - Type: Magical · Element: Ice · Target: AoE · Range: AoE
 - Effects: Evasion Down
 - Notes: Bypasses shadows, but does not remove them.
-- Used by: 87 monsters
+- Used by: 88 monsters
 
 ### Ululation
 Paralyzes all enemies in an area of effect.
@@ -10623,7 +10623,7 @@ Single-target attack that absorbs HP. When used by Ameretat-type Morbols it also
 - Type: Physical · Element: Dark · Target: Single · Range: 1P
 - Effects: HP Drain
 - Notes: Ignores shadows.
-- Used by: 44 monsters
+- Used by: 45 monsters
 
 ### Vampiric Root
 Single-target attack that absorbs HP and one beneficial status effect.
@@ -10631,7 +10631,7 @@ Single-target attack that absorbs HP and one beneficial status effect.
 - Type: Magical · Target: Single · Range: 1P
 - Effects: HP Drain, Dispel
 - Notes: Ignores shadows.
-- Used by: 44 monsters
+- Used by: 45 monsters
 
 ### Vanity Dive
 Single-target physical damage.
@@ -10819,14 +10819,14 @@ Belches noxious fumes at targets in an area of effect, inflicting Silence (30~60
 - Type: Magical · Target: AoE · Range: Unknown radial
 - Effects: Plague, Silence
 - Notes: Bypasses shadows without removing them.
-- Used by: 26 monsters
+- Used by: 27 monsters
 
 ### Villainous Rebuke
 Deals significant damage to players in a cone. Additional effects: Stun and Knockback.
 
 - Type: Physical · Target: Cone AoE · Range: Conal
 - Effects: Damage, Stun, Knockback
-- Used by: 14 monsters
+- Used by: 15 monsters
 
 ### Violent Rupture
 AoE damage with Knockback and Weight.
@@ -10849,7 +10849,7 @@ Cone-shaped attack that inflicts Amnesia.
 
 - Type: Magical · Element: Earth · Target: Cone AoE · Range: Cone
 - Effects: Amnesia
-- Used by: 21 monsters
+- Used by: 22 monsters
 
 ### Viscid Nectar
 Frontal cone. Inflicts Slow (-100%).
@@ -10872,7 +10872,7 @@ Conal water-based damage. Additional effects: Attack Down (-33%), Magic Atk Down
 - Type: Magical · Element: Water · Target: Cone AoE · Range: Conal
 - Effects: Attack Down, Magic Atk Down, Gravity
 - Notes: Removes all shadows. Area/Target: conal, centred on the monster.
-- Used by: 11 monsters
+- Used by: 12 monsters
 
 ### Viscous Deluge
 Applies Bio and various debuffs to enemies.
@@ -11077,7 +11077,7 @@ Deals wind damage in an area of effect. Additional effect: VIT Down (-10, decays
 - Type: Magical · Element: Wind · Target: AoE · Range: Unknown radial
 - Effects: Damage, VIT Down
 - Notes: Removes all shadows.
-- Used by: 42 monsters
+- Used by: 43 monsters
 
 ### Whispers of Ire
 Randomly absorbs 2 to 5 attributes from target.
@@ -11400,7 +11400,7 @@ Grants the user Haste, enhances magic defense, and raises the likelihood of Coun
 - Type: Buff · Target: Self
 - Effects: Haste, Counter, Magic Defense
 - Notes: Also raises Guard rate.
-- Used by: 7 monsters
+- Used by: 8 monsters
 
 ### Zephyr Arrow
 Deals physical damage + Knockback + Bind.
@@ -11451,11 +11451,11 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Amorph
 
-10 families, 393 monsters — Acuex, Botulus, Flan, Hecteyes, Leech, Plovid, Sandworm, Slime, Slug, Worm
+10 families, 398 monsters — Acuex, Botulus, Flan, Hecteyes, Leech, Plovid, Sandworm, Slime, Slug, Worm
 
 ### Family: Acuex
 
-*Ecosystem Amorph · 22 recorded*
+*Ecosystem Amorph · 23 recorded*
 
 > Resistant to physical damage like other slimes.
 > Weak to breath damage, magical damage, and skillchains. Magic-based effects that ignore resistance, such as Quick Draw, will not deal extra damage.
@@ -11485,6 +11485,22 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Resists: Slashing -12.5%, Impact -75%, H2H -62.5%, Piercing -12.5%, Ranged -12.5%, Wind -50%, Lightning -50%, Earth -70%, Water -80%
 - Abilities: Deadening Haze, Foul Waters, Pestilent Plume
 - Zones: Outer RaKaznar (114-116)
+
+#### Belligerent Acuex
+- Flags: NM
+- Detects: Sound
+- Job: Dark Knight
+- Crystal: Water
+- Weak to: Magical +50%, Breath +100%, Fire +50%, Light +30%
+- Resists: Slashing -12.5%, Impact -75%, H2H -62.5%, Piercing -12.5%, Ranged -12.5%, Wind -50%, Lightning -50%, Earth -70%, Water -80%
+- Abilities: Deadening Haze, Foul Waters, Pestilent Plume
+- Zones: Sih Gates
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Lottery (Fulvous Jagil, PH 0x06C) at (I-11), Map 1
+- Drops: Slate Clogs, Nero Breastplate, Celestite (Grit)
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
 
 #### Bilespouting Acuex
 - Level: 118-124
@@ -12600,7 +12616,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Leech
 
-*Ecosystem Amorph · 99 recorded*
+*Ecosystem Amorph · 100 recorded*
 
 > All varietals of Leeches share the same resistance values, including Obdellas.
 > Despoil: Bird Blood, Beastman Blood, and Fiend Blood (Evasion Down).
@@ -12966,6 +12982,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Abilities: Suction, Brain Drain, Regeneration, Drainkiss, MP Drainkiss, TP Drainkiss, Sand Breath, Acid Mist
 - Zones: Dangruf Wadi (85-90)
 - Image: mobimages/leech.png
+
+#### Counterspell Leech
+- Flags: NM
+- Detects: Sound
+- Job: Warrior
+- Crystal: Water
+- Weak to: Fire +30%, Light +50%, Ice +30%
+- Resists: Impact -25%, H2H -25%, Water -50%, Dark -30%
+- Abilities: Suction, Brain Drain, Regeneration, Drainkiss, MP Drainkiss, TP Drainkiss, Sand Breath, Acid Mist
+- Zones: Moh Gates
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Timed at (I-8/9), Map 1
+- Drops: Nero Gauntlets, Slate Beret, Celestite (Conceal)
+- Image: mobimages/leech.png
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
 
 #### Draery Obdella
 - Zones: Outer Ra'Kaznar [U]
@@ -14118,7 +14151,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Slime
 
-*Ecosystem Amorph · 102 recorded*
+*Ecosystem Amorph · 103 recorded*
 
 > Slimes have a degree of resistance to Charm.
 > Clots in CoP regions have an additional effect of HP drain on their auto-attacks.
@@ -15406,6 +15439,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Notes:
     - Titles this grid "Black or Grellow Resistances"; the black and grellow slime models share it.
 
+#### Stoneskin Slime
+- Flags: NM
+- Detects: Sound
+- Job: Warrior
+- Crystal: Water
+- Weak to: Fire +50%, Wind +30%, Lightning +30%, Light +30%, Ice +30%, Earth +30%, Water +30%, Dark +30%
+- Resists: Slashing -50%, Impact -75%, H2H -75%, Piercing -50%, Ranged -50%
+- Abilities: Digest, Fluid Spread, Fluid Toss
+- Zones: Rala Waterways
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Timed at (D-8/9), Map 1
+- Drops: Nero Leggings, Caligo Boots, Celestite (Conceal)
+- Image: mobimages/slime.png
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
+
 #### Stroper Chyme
 - Level: 33-35
 - Flags: Aggressive
@@ -15612,7 +15662,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Slug
 
-*Ecosystem Amorph · 17 recorded*
+*Ecosystem Amorph · 18 recorded*
 
 > Gains an auto-regen II (12/tick) during Rain weather.
 > Tracks by scent, and loses track of the player quickly during rain weather or through water — such as in Pashhow Marshlands [S].
@@ -15798,6 +15848,24 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Zones: Rala Waterways
 - Image: mobimages/slug.png
 
+#### Resilient Slug
+- Flags: NM
+- Detects: Sound, Scent
+- Job: Warrior
+- Crystal: Water
+- Weak to: Fire +15%, Lightning +15%, Ice +15%
+- Resists: Impact -25%, H2H -25%
+- Absorbs: Water
+- Abilities: Corrosive Ooze, Fuscous Ooze, Purulent Ooze, Mucilaginous Ooze
+- Zones: Rala Waterways
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Lottery (New Moon Bats, PH 0x056) at (L-6/7), Map 1
+- Drops: Nero Leggings, Rayless Socks, Celestite (Inhibit)
+- Image: mobimages/slug.png
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
+
 #### Scabrous Slug
 - Level: 56-62
 - Detects: Sound, Scent
@@ -15870,7 +15938,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Worm
 
-*Ecosystem Amorph · 68 recorded*
+*Ecosystem Amorph · 69 recorded*
 
 > Immobile.
 > Will not cast magic unless their target is out of melee range. This does not apply to all worms, but often applies to Notorious Monsters.
@@ -16645,6 +16713,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Spells: Bind, Rasp, Stone IV, Stonega III, Stoneskin, Quake, Stone V
 - Image: mobimages/worm.png
 
+#### Runic Worm
+- Flags: NM
+- Detects: Sound
+- Job: Black Mage / Black Mage, Red Mage
+- Crystal: Earth
+- Weak to: Fire +30%, Wind +50%, Lightning +30%, Light +50%, Ice +30%, Water +30%
+- Resists: Earth -30%
+- Abilities: Full-force Blow, Gastric Bomb, MP Absorption, Sandspin, Sound Vacuum, Tremors
+- Zones: Dho Gates
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Timed at (H/I-8), Map 1
+- Drops: Nero Armet, Rayless Bracers, Celestite (Conceal)
+- Image: mobimages/worm.png
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
+
 #### Sallow Seymour
 - Level: 100-101
 - Flags: NM, Aggressive, Links
@@ -16847,11 +16932,11 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Aquan
 
-10 families, 370 monsters — Crab, Craklaw, Frog, Orobon, Pteraketos, Pugil, Rockfin, Ruszor, Sea Monk, Uragnite
+10 families, 375 monsters — Crab, Craklaw, Frog, Orobon, Pteraketos, Pugil, Rockfin, Ruszor, Sea Monk, Uragnite
 
 ### Family: Crab
 
-*Ecosystem Aquan · 119 recorded*
+*Ecosystem Aquan · 120 recorded*
 
 > Despoil: Land Crab Meat (Slow), Crab Shell (Defense Down).
 > Standard kit is 5 moves. Mega Scissors and Venom Shower are restricted: Mega Scissors is used by Karkinos, Krabimanjaro and Krabkatoa, Venom Shower by those three plus Krabakarpo.
@@ -17063,6 +17148,22 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Zones: Abyssea-Misareaux
 - Content: Abyssea: Abyssea-Misareaux: Adversary
 - Spawn: Fished up (Abyssea-Misareaux, 5 in the zone)
+
+#### Bruiser Crab
+- Flags: NM
+- Detects: Sound
+- Job: Paladin
+- Crystal: Water
+- Weak to: Fire +30%, Wind +30%, Lightning +50%, Light +30%, Ice +50%, Earth +30%, Dark +30%
+- Resists: Water -30%
+- Abilities: Big Scissors, Bubble Curtain, Bubble Shower, Metallic Body, Scissor Guard
+- Zones: Dho Gates
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Lottery (Firth Umbril, PH 0x02F) at (K-7), Map 1
+- Drops: Caligo Mask, Rayless Jerkin, Celestite (Stalwart)
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
 
 #### Bubbly Bernie
 - Level: 9-10
@@ -18368,7 +18469,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Craklaw
 
-*Ecosystem Aquan · 11 recorded*
+*Ecosystem Aquan · 12 recorded*
 
 > Normal melee attacks can be one of three types: Slash (a 3-hit attack), Pincer (conal, additional effect Defense Down -20%), and Spin (AoE, additional effect Stun). These are melee variants, not TP moves.
 > Despoil: Craklaw Pincer (Attack Down).
@@ -18459,6 +18560,22 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Abilities: Sundering Snip, Rending Deluge, Viscid Spindrift, Impenetrable Carapace
 - Zones: Foret de Hennetiel (103-104)
 
+#### Ironshell Craklaw
+- Flags: NM
+- Detects: Sound
+- Crystal: Water
+- Weak to: Magical +12.5%, Breath +12.5%, Blunt +12.5%, H2H +12.5%, Fire +30%, Lightning +30%
+- Resists: Slashing -25%, Piercing -25%, Ranged -25%, Wind -50%, Earth -30%, Water -50%
+- Abilities: Sundering Snip, Rending Deluge, Viscid Spindrift, Impenetrable Carapace
+- Zones: Foret de Hennetiel
+- Content: Orvail Box NMs: Field
+- Spawn: Lottery (Hoary Craklaw, PH 0x039) at (J-7/J-8), near Frontier Station
+- Drops: Olorun Harness, Ruwa Hose, Celestite (Regen)
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Can take 1-2 hours to appear.
+
 #### Marmorkrebs
 - Flags: NM, Aggressive
 - Detects: Sound, Sight
@@ -18525,7 +18642,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Frog
 
-*Ecosystem Aquan · 28 recorded*
+*Ecosystem Aquan · 29 recorded*
 
 > DOES NOT HAVE ANY TP ABILITIES — the whole family. Possesses low melee delay instead.
 > Links with other Frogs, and also with Poroggos.
@@ -18796,6 +18913,21 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Zones: Reisenjima Henge (119)
 - Content: Omen: Sweetwater Mobs
 
+#### Swiftstrike Toad
+- Flags: NM
+- Detects: Sight, Sound
+- Job: Black Mage
+- Crystal: Water
+- Weak to: Lightning +15%
+- Resists: Magical -25%, Light -70%, Ice -30%, Earth -15%, Water -80%
+- Zones: Cirdas Caverns
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Timed at (D-12), Map 1
+- Drops: Caligo Gloves, Rayless Visor, Celestite (Conceal)
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
+
 #### Toad
 - Level: 48-54
 - Flags: Links
@@ -18862,7 +18994,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Orobon
 
-*Ecosystem Aquan · 26 recorded*
+*Ecosystem Aquan · 27 recorded*
 
 > Lanterns can be broken via critical hits; this makes the Orobon also drop an Orobon Lure.
 > Despoil: Orobon Meat (Slow), Orobon Lure.
@@ -19252,6 +19384,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Drops: Kugui, Spagyric Nails, Orobon Lure
 - Notes:
     - This grid as "Orobon Resistances": a flat -12.5% against every damage type, weak to Lightning and Light (+30%), and near-immune to Water (30%).
+
+#### Spellward Orobon
+- Flags: NM
+- Detects: Sound
+- Job: Warrior
+- Crystal: Water
+- Weak to: Fire +15%, Wind +15%, Lightning +30%, Light +30%, Earth +15%
+- Resists: Physical -12.5%, Magical -12.5%, Breath -12.5%, Slashing -12.5%, Impact -12.5%, H2H -12.5%, Piercing -12.5%, Ranged -12.5%, Ice -15%, Water -70%, Dark -40%
+- Abilities: Gnash, Hypnic Lamp, Seaspray, Seismic Tail, Vile Belch
+- Zones: Foret de Hennetiel
+- Content: Orvail Box NMs: Field
+- Spawn: Timed at (H-11), near Bivouac #3
+- Drops: Ruwa Hose, Nzame Bracers, Celestite (Fervor)
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Respawns in roughly 20 minutes.
 
 #### Wetlands Orobon
 - Level: 103
@@ -20893,7 +21042,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Sea Monk
 
-*Ecosystem Aquan · 47 recorded*
+*Ecosystem Aquan · 48 recorded*
 
 > A warrior type monster which attacks with Hand-to-hand, and can double attack.
 > Despoil: Seashell (Magic Defense Down).
@@ -20967,6 +21116,22 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Resists: Water -50%
 - Abilities: Cross Attack, Hard Membrane, Ink Jet, Maelstrom, Regeneration, Tentacle, Whirlwind
 - Zones: Open sea route to Al Zahbi (44-46); Open sea route to Mhaura (44-46)
+
+#### Bruteforce Lyngbakr
+- Flags: NM
+- Detects: Sound
+- Job: Warrior
+- Crystal: Water
+- Weak to: Fire +30%, Wind +30%, Lightning +50%, Light +30%, Ice +50%, Earth +30%, Dark +30%
+- Resists: Water -50%
+- Abilities: Cross Attack, Hard Membrane, Ink Jet, Maelstrom, Regeneration, Tentacle, Whirlwind
+- Zones: Sih Gates
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Timed at (I-8), Map 1
+- Drops: Slate Mitts, Slate Clogs, Celestite (Conceal)
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
 
 #### Cave Kraken
 - Detects: Sound
@@ -21815,7 +21980,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Arcana
 
-18 families, 466 monsters — Acrolith, Bomb, Cardian, Caturae, Cluster, Detector, Djinn, Doll, Evil Weapon, Golem, Grimoire, Iron Giant, Khimaira, Magic Pot, Mammets, Marolith, Mimic, Snoll
+18 families, 467 monsters — Acrolith, Bomb, Cardian, Caturae, Cluster, Detector, Djinn, Doll, Evil Weapon, Golem, Grimoire, Iron Giant, Khimaira, Magic Pot, Mammets, Marolith, Mimic, Snoll
 
 ### Family: Acrolith
 
@@ -27159,7 +27324,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Marolith
 
-*Ecosystem Arcana · 11 recorded*
+*Ecosystem Arcana · 12 recorded*
 
 > Appear as dormant rocks and boulders, but rise up once disturbed (similar to Iron Giants).
 > Tectonic Shift is used only by Notorious Monsters.
@@ -27203,6 +27368,21 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Zones: Everbloom Hollow
 - Notes:
     - Appears in Researcher Expedition 4 (Sauromugue).
+
+#### Everlasting Marolith
+- Flags: NM
+- Detects: Sound, Magic
+- Crystal: Earth
+- Weak to: Lightning +50%
+- Resists: Fire -30%, Wind -30%, Light -30%, Ice -30%, Earth -40%, Water -30%, Dark -30%
+- Abilities: Subduction, Metamorphic Blast, Enervating Grasp, Orogenic Storm
+- Zones: Cirdas Caverns
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Lottery (Tunnel Lizard, PH 0x05A) at (F-9), Map 1
+- Drops: Rayless Visor, Slate Frock, Celestite (Refresh)
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
 
 #### Felsic Marolith
 - Detects: Sound, Magic
@@ -29289,7 +29469,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Beast
 
-16 families, 398 monsters — Behemoth, Buffalo, Cehuetzi, Cerberus, Coeurl, Dhalmel, Gnole, Manticore, Marid, Opo-opo, Raaz, Rabbit, Ram, Sheep, Tiger, Yztarg
+16 families, 400 monsters — Behemoth, Buffalo, Cehuetzi, Cerberus, Coeurl, Dhalmel, Gnole, Manticore, Marid, Opo-opo, Raaz, Rabbit, Ram, Sheep, Tiger, Yztarg
 
 ### Family: Behemoth
 
@@ -31867,7 +32047,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Raaz
 
-*Ecosystem Beast · 9 recorded*
+*Ecosystem Beast · 10 recorded*
 
 > Trait: Counter.
 > Behavior includes movement speed and gimmicks (e.g. Silence prevents its TP moves).
@@ -31958,6 +32138,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Resists: Impact -12.5%, H2H -12.5%, Ice -30%, Dark -30%
 - Abilities: Sweeping Gouge, Barreling Smash, Zealous Snort
 - Zones: Reisenjima (122-124)
+
+#### Keenfang Raaz
+- Flags: NM
+- Detects: Sight, Scent
+- Job: Monk
+- Crystal: Earth
+- Weak to: Slashing +12.5%, Piercing +12.5%, Ranged +12.5%, Fire +30%, Wind +15%, Lightning +15%, Light +15%, Earth +15%, Water +15%
+- Resists: Impact -12.5%, H2H -12.5%, Ice -30%, Dark -30%
+- Abilities: Sweeping Gouge, Barreling Smash, Zealous Snort
+- Zones: Kamihr Drifts
+- Content: Orvail Box NMs: Field
+- Spawn: Lottery (Cicatricose Raaz, PH 0x015) at (I-11), near Bivouac #2
+- Drops: Ruwa Breastplate, Egbesu Frock, Celestite (Counter)
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Can take 1-2 hours to appear.
 
 #### Sharptusk Raaz
 - Level: 111-113
@@ -34403,7 +34600,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Yztarg
 
-*Ecosystem Beast · 7 recorded*
+*Ecosystem Beast · 8 recorded*
 
 > Normal melee is one of three types: a single-target triple attack adding Defense Down (-20%, overwrites Cocoon and similar buffs); a conal/frontal AoE with knockback that reduces player TP; and a conal/frontal AoE with Stun.
 > Two color forms with different resistances: White Yztarg (default — strongly resists Earth, no weakness) and Red Yztarg (weak to Water, resists Fire).
@@ -34423,6 +34620,21 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Resists: Fire -30%, Wind -30%, Lightning -30%, Light -15%, Earth -75%, Water -15%, Dark -15%
 - Abilities: Calcifying Claw, Bonebreaking Barrage, Divesting Stampede, Soulshattering Roar, Beastruction
 - Zones: Escha ZiTah (107-110)
+
+#### Fierce Yztarg
+- Flags: NM
+- Detects: Sight
+- Crystal: Earth
+- Resists: Fire -30%, Wind -30%, Lightning -30%, Light -15%, Earth -75%, Water -15%, Dark -15%
+- Abilities: Calcifying Claw, Bonebreaking Barrage, Divesting Stampede, Soulshattering Roar, Beastruction
+- Zones: Kamihr Drifts
+- Content: Orvail Box NMs: Field
+- Spawn: Timed at (G-8/H-8), near Bivouac #1/#3
+- Drops: Nzame Socks, Egbesu Beret, Celestite (Fervor)
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Respawns in roughly 20 minutes.
 
 #### Fleetstalker
 - Level: 135
@@ -55000,7 +55212,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Bird
 
-12 families, 375 monsters — Amphiptere, Apkallu, Bat, Cockatrice, Colibri, Flock Bat, Greater Bird, Harpeia, Hippogryph, Lesser Bird, Tulfaires, Waktza
+12 families, 378 monsters — Amphiptere, Apkallu, Bat, Cockatrice, Colibri, Flock Bat, Greater Bird, Harpeia, Hippogryph, Lesser Bird, Tulfaires, Waktza
 
 ### Family: Amphiptere
 
@@ -55502,7 +55714,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Bat
 
-*Ecosystem Bird · 91 recorded*
+*Ecosystem Bird · 92 recorded*
 
 > Related family: Flock Bat.
 > Three of the six TP moves are area-gated: Marrow Drain and Subsonics are CoP/ToAU areas only, and Supersonics is ToAU areas only. Bats in the base-game areas have only Blood Drain, Ultrasonics and Soul Accretion.
@@ -55959,6 +56171,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Zones: Sih Gates (119-122)
 - Notes:
     - Drops crest cards used for Escutcheons.
+
+#### Evanescent Bat
+- Flags: NM
+- Detects: Sound
+- Job: Warrior
+- Crystal: Wind
+- Weak to: Piercing +25%, Ranged +25%, Fire +30%, Wind +50%, Lightning +30%, Light +50%, Ice +15%, Earth +30%, Water +30%
+- Resists: Dark -70%
+- Abilities: Blood Drain, Ultrasonics, Marrow Drain, Subsonics, Supersonics, Soul Accretion
+- Zones: Woh Gates
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Timed at (H-7), Map 2
+- Drops: Nero Hose, Caligo Brais, Celestite (Conceal)
+- Image: mobimages/bat.png
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
 
 #### Fetor Bat
 - Detects: Sound
@@ -58262,7 +58491,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Greater Bird
 
-*Ecosystem Bird · 38 recorded*
+*Ecosystem Bird · 39 recorded*
 
 > Typical job: Warrior, White Mage, or Black Mage; typical sub: Warrior, Bard, or Red Mage.
 > Greatly resist dark-based sleeps, but light-based sleeps are not resisted.
@@ -58341,6 +58570,22 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Zones: Eastern Altepa Desert (47-50); Misareaux Coast (47-51)
 - Notes:
     - Standard black roc model with a yellow beak and legs. Covers every Greater Bird except Suzaku and Zduhac.
+
+#### Elusive Stryx
+- Flags: NM
+- Detects: Sight
+- Crystal: Light
+- Weak to: Piercing +25%, Ranged +25%, Ice +50%
+- Resists: Slashing -25%, Impact -25%, H2H -25%, Fire -15%, Wind -50%, Lightning -15%, Light -15%, Earth -15%, Water -15%, Dark -15%
+- Abilities: Feather Barrier, Gliding Spike, Scratch, Triple Attack, Stormwind
+- Zones: Marjami Ravine
+- Content: Orvail Box NMs: Field
+- Spawn: Timed at (F-7/F-8/G-7/G-8), near Bivouac #4
+- Drops: Olorun Boots, Nzame Visor, Celestite (Fervor)
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Respawns in roughly 20 minutes.
 
 #### Embattled Roc
 - Level: 106-109
@@ -60050,7 +60295,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Tulfaires
 
-*Ecosystem Bird · 7 recorded*
+*Ecosystem Bird · 8 recorded*
 
 #### Hakawai
 - Flags: NM, Aggressive, Links
@@ -60128,6 +60373,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
     - Below 50% HP it uses TP moves back to back.
     - At Vengeance 25 it uses an SP ability, spawns an add, and gains a '*-Down' aura at both 75% and 40% HP. The 40% aura may differ from the first or repeat it.
     - Uses Elemental Sforzo and Invincible.
+
+#### Swiftwing Tulfaire
+- Flags: NM
+- Detects: Sight
+- Job: Warrior
+- Crystal: Wind
+- Weak to: Piercing +50%, Ranged +50%, Ice +30%, Earth +30%
+- Resists: Slashing -50%, Fire -50%, Wind -50%, Lightning -30%, Light -30%, Water -30%, Dark -30%
+- Abilities: Swooping Frenzy, Pentapeck, Molting Plumage
+- Zones: Marjami Ravine
+- Content: Orvail Box NMs: Field
+- Spawn: Lottery (Tulfaire, PH 0x025) at (K-12/L-12), near Bivouac #1
+- Drops: Nzame Visor, Egbesu Slops, Celestite (Velocity)
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Can take 1-2 hours to appear.
 
 #### Trembling Tulfaire
 - Level: 106-109
@@ -66913,7 +67175,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Elemental
 
-6 families, 167 monsters — Elemental, Heartwing, Monoceros, Pixie, Porxie, Umbril
+6 families, 168 monsters — Elemental, Heartwing, Monoceros, Pixie, Porxie, Umbril
 
 ### Family: Elemental
 
@@ -68590,7 +68852,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Umbril
 
-*Ecosystem Elemental · 26 recorded*
+*Ecosystem Elemental · 27 recorded*
 
 > Spawns at night within field zones (may remain up within dungeons). Initially appears within the ground, then climbs out after detecting a player.
 > Takes double damage from magical breath attacks (e.g. 1,000 Needles) on top of its magic damage reduction.
@@ -68681,6 +68943,21 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Resists: Magical -12.5%, Slashing -50%, Impact -25%, H2H -25%, Piercing -50%, Ranged -50%, Wind -50%, Lightning -50%, Ice -50%, Water -50%, Dark -95%
 - Abilities: Necrotic Brume, Paralyzing Triad, Crepuscular Grasp, Terminal Bloom
 - Zones: Sih Gates (102-104)
+
+#### Ethereal Umbril
+- Flags: NM
+- Detects: Sight, Magic
+- Crystal: Dark
+- Weak to: Fire +30%, Light +50%
+- Resists: Magical -12.5%, Slashing -50%, Impact -25%, H2H -25%, Piercing -50%, Ranged -50%, Wind -50%, Lightning -50%, Ice -50%, Water -50%, Dark -95%
+- Abilities: Necrotic Brume, Paralyzing Triad, Crepuscular Grasp, Terminal Bloom
+- Zones: Moh Gates
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Lottery (Disturbed Matamata, PH 0x048) at (F/G-7), Map 1
+- Drops: Slate Beret, Caligo Harness, Celestite (Casting)
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
 
 #### Festering Umbril
 - Level: 113-116
@@ -69666,7 +69943,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Lizard
 
-9 families, 250 monsters — Adamantoise, Bugard, Eft, Gabbrath, Hill Lizard, Matamata, Peiste, Raptor, Wivre
+9 families, 251 monsters — Adamantoise, Bugard, Eft, Gabbrath, Hill Lizard, Matamata, Peiste, Raptor, Wivre
 
 ### Family: Adamantoise
 
@@ -71750,7 +72027,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Matamata
 
-*Ecosystem Lizard · 11 recorded*
+*Ecosystem Lizard · 12 recorded*
 
 > Has three auto-attacks: a forward bite (single-target, ignores shadows, unblockable by shields), a sideways head swipe (conal, takes shadows, adds Stun), and a full-body spin (AoE, takes shadows, adds Knockback).
 > Has notable Fire and Water magic evasion.
@@ -71824,6 +72101,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Weak to: Magical +50%, Breath +50%
 - Resists: Slashing -12.5%, Impact -25%, H2H -25%, Piercing -12.5%, Ranged -12.5%, Fire -50%, Lightning -30%, Ice -30%, Water -50%
 - Abilities: Cranial Thrust, Embalming Earth, Scalding Breath, Tail Thwack, Debilitating Spout
+
+#### Ironhide Matamata
+- Flags: NM
+- Detects: Sound
+- Job: Warrior
+- Crystal: Fire
+- Weak to: Magical +50%, Breath +50%
+- Resists: Slashing -12.5%, Impact -25%, H2H -25%, Piercing -12.5%, Ranged -12.5%, Fire -50%, Lightning -30%, Ice -30%, Water -50%
+- Abilities: Cranial Thrust, Embalming Earth, Scalding Breath, Tail Thwack, Debilitating Spout
+- Zones: Morimar Basalt Fields
+- Content: Orvail Box NMs: Field
+- Spawn: Lottery (Sinewy Matamata, PH 0x176) at (E-7), near Bivouac #4
+- Drops: Nzame Braccae, Olorun Mask, Celestite (Sustain)
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Can take 1-2 hours to appear.
 
 #### Matamata
 - Level: 103
@@ -74118,7 +74412,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Plantoid
 
-14 families, 408 monsters — Belladonna, Flytrap, Funguar, Goobbue, Leafkin, Mandragora, Morbol, Panopt, Rafflesia, Sabotender, Sapling, Snapweed, Treant, Yggdreant
+14 families, 411 monsters — Belladonna, Flytrap, Funguar, Goobbue, Leafkin, Mandragora, Morbol, Panopt, Rafflesia, Sabotender, Sapling, Snapweed, Treant, Yggdreant
 
 ### Family: Belladonna
 
@@ -76640,7 +76934,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Morbol
 
-*Ecosystem Plantoid · 47 recorded*
+*Ecosystem Plantoid · 48 recorded*
 
 > Vampiric Lash also absorbs all beneficial status effects when used by Ameretat-type Morbols.
 
@@ -77337,6 +77631,24 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
     - Drops 4-5 Eschalixir / Eschalixir +1 and 0-1 Eschalixir +2.
     - Unlocks the STR/VIT Vorseal.
 
+#### Spellward Ameretat
+- Flags: NM
+- Detects: Sound
+- Job: Warrior
+- Crystal: Earth
+- Weak to: Slashing +12.5%, Fire +15%, Wind +15%, Lightning +15%, Light +15%, Ice +15%
+- Resists: Impact -12.5%, H2H -12.5%, Piercing -12.5%, Ranged -12.5%, Earth -40%, Water -40%, Dark -50%
+- Abilities: Bad Breath, Impale, Sweet Breath, Vampiric Lash, Vampiric Root
+- Zones: Morimar Basalt Fields
+- Content: Orvail Box NMs: Field
+- Spawn: Timed at (H-5/H-6), near Bivouac #5, on the lower level
+- Drops: Olorun Mask, Ruwa Leggings, Celestite (Fervor)
+- Image: mobimages/ameretat.png
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Respawns in roughly 20 minutes.
+
 #### Stroper
 - Level: 31-34
 - Flags: Aggressive
@@ -77621,7 +77933,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Rafflesia
 
-*Ecosystem Plantoid · 21 recorded*
+*Ecosystem Plantoid · 22 recorded*
 
 > Floral Bouquet charms nearby Bees; Bloody Caress then prioritizes draining the charmed Bees' HP over the player.
 > Despoil yields Rafflesia Vine (Attack Down) or Rafflesia Petal (Defense Down).
@@ -77918,6 +78230,24 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Spawn: Geas Fete (summoned by Vir'ava)
 - Notes:
     - Black Rafflesia adds that spawn during the Vir'ava fight; Vir'ava can eat them to recover, so they are usually pulled or slept rather than left standing.
+
+#### Voracious Rafflesia
+- Flags: NM
+- Detects: Sound
+- Job: Dark Knight
+- Crystal: Earth
+- Weak to: Slashing +12.5%, Fire +30%, Wind +15%
+- Resists: Lightning -15%, Light -30%, Earth -40%
+- Abilities: Seedspray, Bloody Caress, Floral Bouquet, Rotten Stench, Viscid Emission
+- Zones: Yorcia Weald
+- Content: Orvail Box NMs: Field
+- Spawn: Timed at (H-9), near Bivouac #2
+- Drops: Egbesu Mitts, Olorun Brais, Celestite (Fervor)
+- Image: mobimages/rafflesia.png
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Respawns in roughly 20 minutes.
 
 ### Family: Sabotender
 
@@ -78675,7 +79005,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Snapweed
 
-*Ecosystem Plantoid · 9 recorded*
+*Ecosystem Plantoid · 10 recorded*
 
 > Weak to Fire and Ice; strongly resists most elements.
 
@@ -78765,6 +79095,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
     - On V25, will use an SP ability, spawn an add, and gain a "-Down" aura at both 75% and 40%. The -Down aura at 40% may change or be the same as the previous one.
     - Unaffected by Leviathan's Tidal Roar.
     - Drops the Information on Raskovniche key item, which allows players to purchase the Beithir Ring.
+
+#### Ravenous Snapweed
+- Flags: NM
+- Detects: Sound
+- Job: Warrior
+- Crystal: Earth
+- Weak to: Magical +25%, Fire +30%, Ice +30%
+- Resists: Impact -25%, H2H -25%, Piercing -25%, Ranged -25%, Wind -50%, Lightning -50%, Light -30%, Earth -30%, Water -40%, Dark -50%
+- Abilities: Stink Bomb, Nepenthic Plunge, Nectarous Deluge, Tickling Tendrils, Infaunal Flop
+- Zones: Yorcia Weald
+- Content: Orvail Box NMs: Field
+- Spawn: Lottery (Snapweed, PH 0x0A6) at (J-10), near Bivouac #2
+- Drops: Olorun Brais, Nzame Jerkin, Celestite (Store TP)
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Can take 1-2 hours to appear.
 
 #### Sloshmouth Snapweed
 - Level: 107-109
@@ -82356,7 +82703,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Undead
 
-12 families, 612 monsters — Corpselight, Corse, Defiant, Doomed, Dullahan, Fomor, Ghost, Hound, Naraka, Qutrub, Skeleton, Vampyr
+12 families, 613 monsters — Corpselight, Corse, Defiant, Doomed, Dullahan, Fomor, Ghost, Hound, Naraka, Qutrub, Skeleton, Vampyr
 
 ### Family: Corpselight
 
@@ -83605,7 +83952,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Dullahan
 
-*Ecosystem Undead · 15 recorded*
+*Ecosystem Undead · 16 recorded*
 
 #### Acrimonious Dullahan
 - Flags: NM
@@ -83679,6 +84026,22 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Immune: Drain, Aspir
 - Abilities: Atramentous Libations, Infernal Bulwark, Stygian Release, Villainous Rebuke
 - Zones: RaKaznar Inner Court (123-124)
+
+#### Duskblade Dullahan
+- Flags: NM
+- Detects: Sound, Blood
+- Job: Paladin / Dark Knight
+- Crystal: Dark
+- Weak to: Magical +12.5%, Breath +12.5%, Fire +30%, Light +30%
+- Resists: Slashing -12.5%, Piercing -12.5%, Ranged -12.5%, Wind -30%, Lightning -30%, Ice -70%, Earth -40%, Water -40%, Dark -85%
+- Abilities: Atramentous Libations, Infernal Bulwark, Stygian Release, Villainous Rebuke
+- Zones: Woh Gates
+- Content: Orvail Box NMs: Dungeon
+- Spawn: Lottery (Bound Twitherym, PH 0x0FF) at (F-8, F-9, H-8), Map 2
+- Drops: Rayless Braccae, Slate Slops, Celestite (Might)
+- Notes:
+    - Leaves a locked Treasure Chest for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Chest Key from Shabi in Western Adoulin (I-9).
 
 #### Gogmagog
 - Flags: NM, Aggressive
@@ -90936,7 +91299,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ## Ecosystem: Vermin
 
-20 families, 570 monsters — Antlion, Bee, Beetle, Bztavian, Chapuli, Chigoe, Crawler, Diremite, Fly, Giant Gnat, Gnat, Ladybug, Lucani, Mantid, Mosquito, Scorpion, Spider, Twitherym, Wamoura, Wamouracampa
+20 families, 572 monsters — Antlion, Bee, Beetle, Bztavian, Chapuli, Chigoe, Crawler, Diremite, Fly, Giant Gnat, Gnat, Ladybug, Lucani, Mantid, Mosquito, Scorpion, Spider, Twitherym, Wamoura, Wamouracampa
 
 ### Family: Antlion
 
@@ -92824,7 +93187,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Chapuli
 
-*Ecosystem Vermin · 16 recorded*
+*Ecosystem Vermin · 17 recorded*
 
 > Despoil: Chapuli Horn and Chapuli Wing (Accuracy Down).
 > Chapuli have Green and Yellow resistance variants; the Green Variant is shown here.
@@ -92939,6 +93302,23 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Resists: Wind -30%, Earth -30%, Dark -30%
 - Abilities: Sensilla Blades, Tegmina Buffet, Sanguinary Slash, Nature's Meditation
 - Zones: Moh Gates; Sih Gates
+
+#### Feral Chapuli
+- Flags: NM
+- Detects: Sight
+- Job: Warrior
+- Crystal: Wind
+- Weak to: Lightning +30%, Ice +30%, Water +30%
+- Resists: Wind -30%, Earth -30%, Dark -30%
+- Abilities: Sensilla Blades, Tegmina Buffet, Sanguinary Slash, Nature's Meditation
+- Zones: Ceizak Battlegrounds
+- Content: Orvail Box NMs: Field
+- Spawn: Timed at (H-9), near Bivouac #1
+- Drops: Ruwa Armet, Olorun Gloves, Celestite (Fervor)
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Respawns in roughly 20 minutes.
 
 #### Fernfelling Chapuli
 - Level: 100-101
@@ -97501,7 +97881,7 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 
 ### Family: Twitherym
 
-*Ecosystem Vermin · 24 recorded*
+*Ecosystem Vermin · 25 recorded*
 
 > Typically link with other Twitherym; come in a cloud-of-small-butterflies form and the single large Fluturini form.
 > Have MP. Despoil: Twitherym Wing (Accuracy Down).
@@ -97667,6 +98047,24 @@ These are player job abilities and weapon skills that a monster genuinely uses; 
 - Abilities: Slice 'n' Dice, Blackout, Tempestuous Upheaval
 - Zones: Morimar Basalt Fields (102-104)
 - Image: mobimages/twitherym.png
+
+#### Jolly Twitherym
+- Flags: NM
+- Detects: Sound
+- Job: Red Mage
+- Crystal: Wind
+- Weak to: Piercing +25%, Ranged +25%, Lightning +30%, Ice, Water +30%
+- Resists: Magical -12.5%, Breath -12.5%, Light -30%, Earth -50%
+- Abilities: Slice 'n' Dice, Blackout, Tempestuous Upheaval
+- Zones: Yahse Hunting Grounds
+- Content: Orvail Box NMs: Field
+- Spawn: Timed at (J-6/K-6), near Bivouac #1
+- Drops: Ruwa Gauntlets, Egbesu Clogs, Celestite (Fervor)
+- Image: mobimages/twitherym.png
+- Notes:
+    - Leaves a locked Treasure Box for 3 minutes when defeated.
+    - Anyone who earned EXP from the kill can open it once for free, but loses that on leaving the area. Anyone else, or a second opening, needs an Orvail Box Key from Shabi in Western Adoulin (I-9).
+    - Respawns in roughly 20 minutes.
 
 #### Lavender Twitherym
 - Level: 100-105
